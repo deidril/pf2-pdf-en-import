@@ -20413,8 +20413,7 @@ export class HelyxEntity
         output_.any('description',this.#description);
         output_.field('img', this.#img);
         output_.field('token', this.#token);
-        output_.field('model', this.#model);
-        return output_.inlined_attributes(this,  ['rarity']);
+        return output_.inlined_attributes(this,  ['model','rarity']);
     }      
 }
 export class HelyxJournalBlock 
@@ -187858,7 +187857,7 @@ export class HelyxPFSQuest15
     static title = "pfsq15";
     static prefix = "pfsq15";
     static nbPages = 24;
-    static identification = { page: 24, block: 127, value: 'Pathfinder  Society  Quest  #15:  In  the  Footsteps  of  Horror  ' };
+    static identification = {position : { page:24,  x:312, y:131}, value: 'Pathfinder  Society  Quest  #15:  In  the  Footsteps  of  Horror  ' };
 
     static resources_directories = [ "actors", "scenes", "items", "assets"];
     static drm = "FREE" ;
@@ -187873,8 +187872,8 @@ export class HelyxPFSQuest15
     static summary = 
     {
         cover: { image: "cover", x: 0, y: 0, width: 1261, height: 649 },
-        title: "PFSQ15 - {{{xlf 1009 1 'any'}}} {{{xlf 1011 0 'any'}}}",
-        summary:  "{{{pxl 2084 4}}}"
+        title: "PFSQ15 - {{{xylf 1 110 165 2 'any'}}} {{{xylf 1 78 105 1 'any'}}}",
+        summary:  "{{{pxyl 2 248 315 5}}}"
     };
 
     static contents = 
@@ -187891,73 +187890,73 @@ export class HelyxPFSQuest15
         }} 
     };
 
-    static fonts = [{"position":2092,"flags":{"italic":true},"roles":["paragraph"]}
-,{"position":2096,"flags":{"bold":true},"roles":["paragraph"]}
-,{"position":3000,"flags":{"skip":true},"roles":["watermark"],"index":0}
-,{"position":3002,"flags":{"skip":true},"roles":["watermark"],"index":1}
-,{"position":3008,"flags":{"skip":true},"roles":["page-number"],"index":2}
-,{"position":3009,"flags":{"skip":true},"roles":["title"],"index":3}
-,{"position":3010,"flags":{"sideblock":true},"roles":["journal-title"],"index":4}
-,{"position":3013,"flags":{"skip":true},"roles":["title"],"index":5}
-,{"position":3016,"flags":{"sideblock":true},"roles":["paragraph"],"index":6}
-,{"position":3021,"flags":{"italic":true,"sideblock":true},"roles":["paragraph"],"index":7}
-,{"position":3024,"flags":{},"roles":["journal-title"],"index":8}
-,{"position":3025,"flags":{},"roles":["paragraph"],"index":9}
-,{"position":3061,"flags":{},"roles":["read-section"],"index":10}
-,{"position":3081,"flags":{},"roles":["read-section"],"index":11}
-,{"position":3082,"flags":{"bold":true},"roles":["paragraph","section"],"index":12}
-,{"position":3094,"flags":{"skip":true},"roles":["map"],"index":13}
-,{"position":3095,"flags":{"skip":true},"roles":["map"],"index":14}
-,{"position":3096,"flags":{"skip":true},"roles":["map"],"index":15}
-,{"position":3097,"flags":{"skip":true},"roles":["map"],"index":16}
-,{"position":3099,"flags":{"skip":true},"roles":["map"],"index":17}
-,{"position":3100,"flags":{"skip":true},"roles":["map"],"index":18}
-,{"position":3101,"flags":{"skip":true},"roles":["map"],"index":19}
-,{"position":3109,"flags":{"skip":true},"roles":["map"],"index":20}
-,{"position":3113,"flags":{"skip":true},"roles":["map"],"index":21}
-,{"position":3117,"flags":{"skip":true},"roles":["watermark"],"index":22}
-,{"position":4008,"flags":{"sideblock":true},"roles":["image-name","journal-title"],"index":23}
-,{"position":4012,"flags":{"skip":true},"roles":["title"],"index":24}
-,{"position":4020,"flags":{},"roles":["section"],"index":25}
-,{"position":4025,"flags":{"bold":true},"roles":["stat-block"],"index":26}
-,{"position":4026,"flags":{},"roles":["stat-block"],"index":27}
-,{"position":4062,"flags":{},"roles":["journal-title"],"index":28}
-,{"position":5008,"flags":{"skip":true},"roles":["map"],"index":29}
-,{"position":5015,"flags":{"skip":true},"roles":["map"],"index":30}
-,{"position":6125,"flags":{},"roles":["creature-title"],"index":31}
-,{"position":10017,"flags":{"italic":true},"roles":["paragraph"],"index":32}
-,{"position":11028,"flags":{},"roles":["stat-block","pf2-tags"],"index":33}
-,{"position":11071,"flags":{"glyphs":true},"roles":["stat-block"],"index":34,"glyphs":{"[[reaction]]":"<span class='activity-icon'>R</span>","[reaction]":"<span class='activity-icon'>R</span>","[one-action]":"<span class='activity-icon'>A</span>","[two-actions]":"<span class='activity-icon'>D</span>","[three-actions]":"<span class='activity-icon'>T</span>","[free-action]":"<span class='activity-icon'>F</span>"}}
-,{"position":11160,"flags":{"bold":true,"sideblock":true},"roles":["paragraph"],"index":35}
-,{"position":14022,"flags":{"italic":true},"roles":["stat-block"],"index":36}
-,{"position":22015,"flags":{},"roles":["paragraph"],"index":37}
-,{"position":22017,"flags":{},"roles":["paragraph"],"index":38}
-,{"position":22026,"flags":{},"roles":["paragraph"],"index":39}
-,{"position":23008,"flags":{"skip":true},"roles":["unknow"],"index":40}
-,{"position":23009,"flags":{"skip":true},"roles":["unknow"],"index":41}
-,{"position":23012,"flags":{"skip":true},"roles":["unknow"],"index":42}
-,{"position":23030,"flags":{},"roles":["paragraph"],"index":43}
-,{"position":23041,"flags":{"skip":true},"roles":["unknow"],"index":44}
-,{"position":23043,"flags":{"skip":true},"roles":["unknow"],"index":45}
-,{"position":24101,"flags":{"bold":true},"roles":["paragraph"],"index":46}
-,{"position":24107,"flags":{"bold":true,"italic":true},"roles":["paragraph"],"index":47}
-,{"position":24113,"flags":{},"roles":["paragraph"],"index":48}
-,{"position":24115,"flags":{"bold":true},"roles":["paragraph"],"index":49}
-,{"position":24127,"flags":{"bold":true,"italic":true},"roles":["paragraph"],"index":50}
-,{"position":24130,"flags":{"bold":true},"roles":["paragraph"],"index":51}
-,{"position":24132,"flags":{},"roles":["paragraph"],"index":52}
+    static fonts = [{"src":{"page":2,"index":2092,"x":381,"y":411},"position":2092,"flags":{"italic":true},"roles":["paragraph"]}
+,{"src":{"page":2,"index":2096,"x":248,"y":531},"position":2096,"flags":{"bold":true},"roles":["paragraph"]}
+,{"src":{"page":3,"index":3000,"x":172,"y":2},"position":3000,"flags":{"skip":true},"roles":["watermark"],"index":0}
+,{"src":{"page":3,"index":3002,"x":0,"y":0},"position":3002,"flags":{"skip":true},"roles":["watermark"],"index":1}
+,{"src":{"page":3,"index":3008,"x":299,"y":14},"position":3008,"flags":{"skip":true},"roles":["page-number"],"index":2}
+,{"src":{"page":3,"index":3009,"x":218,"y":41},"position":3009,"flags":{"skip":true},"roles":["title"],"index":3}
+,{"src":{"page":3,"index":3010,"x":218,"y":41},"position":3010,"flags":{"sideblock":true},"roles":["journal-title"],"index":4}
+,{"src":{"page":3,"index":3013,"x":132,"y":718},"position":3013,"flags":{"skip":true},"roles":["title"],"index":5}
+,{"src":{"page":3,"index":3016,"x":321,"y":603},"position":3016,"flags":{"sideblock":true},"roles":["paragraph"],"index":6}
+,{"src":{"page":3,"index":3021,"x":442,"y":555},"position":3021,"flags":{"italic":true,"sideblock":true},"roles":["paragraph"],"index":7}
+,{"src":{"page":3,"index":3024,"x":72,"y":627},"position":3024,"flags":{},"roles":["journal-title"],"index":8}
+,{"src":{"page":3,"index":3025,"x":72,"y":615},"position":3025,"flags":{},"roles":["paragraph"],"index":9}
+,{"src":{"page":3,"index":3061,"x":72,"y":159},"position":3061,"flags":{},"roles":["read-section"],"index":10}
+,{"src":{"page":3,"index":3081,"x":377,"y":207},"position":3081,"flags":{},"roles":["read-section"],"index":11}
+,{"src":{"page":3,"index":3082,"x":321,"y":183},"position":3082,"flags":{"bold":true},"roles":["paragraph","section"],"index":12}
+,{"src":{"page":3,"index":3094,"x":315,"y":523},"position":3094,"flags":{"skip":true},"roles":["map"],"index":13}
+,{"src":{"page":3,"index":3095,"x":389,"y":459},"position":3095,"flags":{"skip":true},"roles":["map"],"index":14}
+,{"src":{"page":3,"index":3096,"x":389,"y":459},"position":3096,"flags":{"skip":true},"roles":["map"],"index":15}
+,{"src":{"page":3,"index":3097,"x":387,"y":512},"position":3097,"flags":{"skip":true},"roles":["map"],"index":16}
+,{"src":{"page":3,"index":3099,"x":440,"y":418},"position":3099,"flags":{"skip":true},"roles":["map"],"index":17}
+,{"src":{"page":3,"index":3100,"x":440,"y":418},"position":3100,"flags":{"skip":true},"roles":["map"],"index":18}
+,{"src":{"page":3,"index":3101,"x":493,"y":406},"position":3101,"flags":{"skip":true},"roles":["map"],"index":19}
+,{"src":{"page":3,"index":3109,"x":363,"y":432},"position":3109,"flags":{"skip":true},"roles":["map"],"index":20}
+,{"src":{"page":3,"index":3113,"x":376,"y":459},"position":3113,"flags":{"skip":true},"roles":["map"],"index":21}
+,{"src":{"page":3,"index":3117,"x":172,"y":2},"position":3117,"flags":{"skip":true},"roles":["watermark"],"index":22}
+,{"src":{"page":4,"index":4008,"x":123,"y":87},"position":4008,"flags":{"sideblock":true},"roles":["image-name","journal-title"],"index":23}
+,{"src":{"page":4,"index":4012,"x":159,"y":736},"position":4012,"flags":{"skip":true},"roles":["title"],"index":24}
+,{"src":{"page":4,"index":4020,"x":72,"y":615},"position":4020,"flags":{},"roles":["section"],"index":25}
+,{"src":{"page":4,"index":4025,"x":72,"y":555},"position":4025,"flags":{"bold":true},"roles":["stat-block"],"index":26}
+,{"src":{"page":4,"index":4026,"x":129,"y":555},"position":4026,"flags":{},"roles":["stat-block"],"index":27}
+,{"src":{"page":4,"index":4062,"x":312,"y":339},"position":4062,"flags":{},"roles":["journal-title"],"index":28}
+,{"src":{"page":5,"index":5008,"x":98,"y":661},"position":5008,"flags":{"skip":true},"roles":["map"],"index":29}
+,{"src":{"page":5,"index":5015,"x":78,"y":157},"position":5015,"flags":{"skip":true},"roles":["map"],"index":30}
+,{"src":{"page":6,"index":6125,"x":312,"y":87},"position":6125,"flags":{},"roles":["creature-title"],"index":31}
+,{"src":{"page":10,"index":10017,"x":238,"y":651},"position":10017,"flags":{"italic":true},"roles":["paragraph"],"index":32}
+,{"src":{"page":11,"index":11028,"x":77,"y":506},"position":11028,"flags":{},"roles":["stat-block","pf2-tags"],"index":33}
+,{"src":{"page":11,"index":11071,"x":96,"y":387},"position":11071,"flags":{"glyphs":true},"roles":["stat-block"],"glyphs":{"[[reaction]]":"<span class='activity-icon'>R</span>","[reaction]":"<span class='activity-icon'>R</span>","[one-action]":"<span class='activity-icon'>A</span>","[two-actions]":"<span class='activity-icon'>D</span>","[three-actions]":"<span class='activity-icon'>T</span>","[free-action]":"<span class='activity-icon'>F</span>"},"index":34}
+,{"src":{"page":11,"index":11160,"x":330,"y":627},"position":11160,"flags":{"bold":true,"sideblock":true},"roles":["paragraph"],"index":35}
+,{"src":{"page":14,"index":14022,"x":128,"y":639},"position":14022,"flags":{"italic":true},"roles":["stat-block"],"index":36}
+,{"src":{"page":22,"index":22015,"x":77,"y":648},"position":22015,"flags":{},"roles":["paragraph"],"index":37}
+,{"src":{"page":22,"index":22017,"x":77,"y":632},"position":22017,"flags":{},"roles":["paragraph"],"index":38}
+,{"src":{"page":22,"index":22026,"x":72,"y":555},"position":22026,"flags":{},"roles":["paragraph"],"index":39}
+,{"src":{"page":23,"index":23008,"x":159,"y":678},"position":23008,"flags":{"skip":true},"roles":["unknow"],"index":40}
+,{"src":{"page":23,"index":23009,"x":339,"y":688},"position":23009,"flags":{"skip":true},"roles":["unknow"],"index":41}
+,{"src":{"page":23,"index":23012,"x":34,"y":643},"position":23012,"flags":{"skip":true},"roles":["unknow"],"index":42}
+,{"src":{"page":23,"index":23030,"x":142,"y":583},"position":23030,"flags":{},"roles":["paragraph"],"index":43}
+,{"src":{"page":23,"index":23041,"x":258,"y":641},"position":23041,"flags":{"skip":true},"roles":["unknow"],"index":44}
+,{"src":{"page":23,"index":23043,"x":417,"y":559},"position":23043,"flags":{"skip":true},"roles":["unknow"],"index":45}
+,{"src":{"page":24,"index":24101,"x":81,"y":121},"position":24101,"flags":{"bold":true},"roles":["paragraph"],"index":46}
+,{"src":{"page":24,"index":24107,"x":81,"y":95},"position":24107,"flags":{"bold":true,"italic":true},"roles":["paragraph"],"index":47}
+,{"src":{"page":24,"index":24113,"x":312,"y":215},"position":24113,"flags":{},"roles":["paragraph"],"index":48}
+,{"src":{"page":24,"index":24115,"x":312,"y":199},"position":24115,"flags":{"bold":true},"roles":["paragraph"],"index":49}
+,{"src":{"page":24,"index":24127,"x":312,"y":131},"position":24127,"flags":{"bold":true,"italic":true},"roles":["paragraph"],"index":50}
+,{"src":{"page":24,"index":24130,"x":312,"y":693},"position":24130,"flags":{"bold":true},"roles":["paragraph"],"index":51}
+,{"src":{"page":24,"index":24132,"x":370,"y":685},"position":24132,"flags":{},"roles":["paragraph"],"index":52}
 ];
-    static fonts_files = [ "fonts" ];
+    static fonts_files = [ "fonts_v6" ];
 
-    static images = [{"position":{"page":1,"index":111},"idname":"cover","target":"assets"}
-,{"position":{"page":3,"index":901},"idname":"wig","target":"assets"}
-,{"position":{"page":4,"index":120},"idname":"ambrus-valsin.actor","target":"actors","tokens":[{"x":168,"y":27,"w":188,"h":188,"idname":"ambrus-valsin.token","target":"actors","model":"green_marble"}]}
-,{"position":{"page":5,"index":120},"idname":"scene-a","target":"scenes","transformation":{"rotation":90}}
-,{"position":{"page":7,"index":120},"idname":"shadow-born-stalker.actor","target":"actors","transformation":{"flip":"H"},"tokens":[{"x":332,"y":25,"w":223,"h":223,"idname":"shadow-born-stalker.token","target":"actors","model":"red_evil"}]}
-,{"position":{"page":8,"index":120},"idname":"alystair-caskwater.actor","target":"actors","tokens":[{"x":202,"y":7,"w":190,"h":190,"idname":"alystair-caskwater.token","target":"actors","model":"red_evil"}]}
-,{"position":{"page":9,"index":656},"idname":"skeletal-guard.actor","target":"actors","tokens":[{"x":179,"y":34,"w":184,"h":184,"idname":"skeletal-guard.token","target":"actors","model":"red_evil"}]}
+    static images = [{"position":{"page":1,"x":-1,"y":246},"idname":"cover","target":"assets"}
+,{"position":{"page":3,"x":311,"y":387},"idname":"wig","target":"assets"}
+,{"position":{"page":4,"x":33,"y":62},"idname":"ambrus-valsin.actor","target":"actors","tokens":[{"x":168,"y":27,"w":188,"h":188,"idname":"ambrus-valsin.token","target":"actors","model":"green_marble"}]}
+,{"position":{"page":5,"x":72,"y":699},"idname":"scene-a","target":"scenes","transformation":{"rotation":90}}
+,{"position":{"page":7,"x":373,"y":53},"idname":"shadow-born-stalker.actor","target":"actors","transformation":{"flip":"H"},"tokens":[{"x":332,"y":25,"w":223,"h":223,"idname":"shadow-born-stalker.token","target":"actors","model":"red_evil"}]}
+,{"position":{"page":8,"x":8,"y":42},"idname":"alystair-caskwater.actor","target":"actors","tokens":[{"x":202,"y":7,"w":190,"h":190,"idname":"alystair-caskwater.token","target":"actors","model":"red_evil"}]}
+,{"position":{"page":9,"x":13,"y":44},"idname":"skeletal-guard.actor","target":"actors","tokens":[{"x":179,"y":34,"w":184,"h":184,"idname":"skeletal-guard.token","target":"actors","model":"red_evil"}]}
 ];
-    static images_files = [ "images" ];
+    static images_files = [ "images_v6" ];
 
     static import_order = [ "pfsq15_skeleton-guard", "pfsq15_elite-skeleton-guard", "pfsq15_shadow-draugr", "pfsq15_weak-shadow-draugr", "pfsq15_shadowborn-stalker", "pfsq15_elite-shadowborn-stalker", "pfsq15_shadowborn-slayer", "pfsq15_elite-shadowborn-slayer", "pfsq15_arisen-shadow-pixie", "pfsq15_elite-arisen-shadow-pixie", "pfsq15_arisen-umbral-pixie", "pfsq15_elite-arisen-umbral-pixie", "pfsq15_ambrus-valsin", "pfsq15_pit-of-lives-lost_lvl1-2", "pfsq15_pit-of-lives-lost_lvl3-4", "pfsq15_alystair_lvl1-2", "pfsq15_vengeful-alystair_lvl1-2", "pfsq15_alystair_lvl3-4", "pfsq15_vengeful-alystair_lvl3-4", "pfsq15_cover_j", "pfsq15_adventure", "pfsq15_apx1", "pfsq15_apx2", "pfsq15_apx3", "pfsq15_oplay", "pfsq15_scene-a"];
     static items = new Map([[ "pfsq15_skeleton-guard" ,{
@@ -188065,7 +188064,7 @@ export class HelyxPFSQuest15
 			}
 		}
 	},
-	"name": "{{{xlf 11091 0 'anze'}}}",
+	"name": "{{{xylf 11 312 495 1 'aenz'}}}",
 	"img": {
 		"src": "{{{imgpath 'shadow-born-stalker.actor'}}}"
 	},
@@ -188107,7 +188106,7 @@ export class HelyxPFSQuest15
 			}
 		}
 	},
-	"name": "{{{xlf 16094 0 'anze'}}}",
+	"name": "{{{xylf 16 312 483 1 'aenz'}}}",
 	"img": {
 		"src": "{{{imgpath 'shadow-born-stalker.actor'}}}"
 	},
@@ -188217,7 +188216,7 @@ export class HelyxPFSQuest15
 			}
 		}
 	},
-	"name": "{{{xlf 21014 0 'an'}}}",
+	"name": "{{{xylf 21 128 399 1 'an'}}}",
 	"img": {
 		"src": "{{{imgpath 'ambrus-valsin.actor'}}}"
 	},
@@ -188339,7 +188338,7 @@ export class HelyxPFSQuest15
 		"type": "JournalEntry",
 		"target": "pfsq15_journals"
 	},
-	"name": "00 {{{xlf 1009 1 'any'}}} {{{xlf 1011 0 'any'}}}",
+	"name": "00 {{{xylf 1 110 165 2 'any'}}} {{{xylf 1 78 105 1 'any'}}}",
 	"pages": [
 		{
 			"helyx": {
@@ -188366,20 +188365,20 @@ export class HelyxPFSQuest15
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xlf 2013 0 'b'}}} {{{xl 2015 0}}}",
-						"{{{xlf 2016 0 'b'}}} {{{xl 2018 0}}}",
-						"{{{xlf 2019 0 'b'}}} {{{xl 2021 0}}}",
-						"{{{xlf 2022 0 'b'}}} {{{xl 2024 0}}}",
-						"{{{xlf 2025 0 'b'}}} {{{xl 2027 0}}}",
-						"{{{xlf 2028 0 'b'}}} {{{xl 2030 0}}}",
-						"{{{xlf 2031 0 'b'}}} {{{xl 2033 0}}}",
-						"{{{xlf 2034 0 'b'}}} {{{xl 2036 0}}}",
-						"{{{xlf 2037 0 'b'}}} {{{xl 2039 0}}}",
-						"{{{xlf 2040 0 'b'}}} {{{xl 2042 0}}}",
-						"{{{xlf 2043 0 'b'}}} {{{xl 2045 0}}}",
-						"{{{xlf 2046 0 'b'}}} {{{xl 2048 0}}}",
-						"{{{xlf 2049 0 'b'}}} {{{xl 2051 0}}}",
-						"{{{xlf 2052 0 'b'}}} {{{xl 2054 0}}}"
+						"{{{xylf 2 12 690 1 'b'}}} {{{xyl 2 12 680 1}}}",
+						"{{{xylf 2 12 663 1 'b'}}} {{{xyl 2 12 653 1}}}",
+						"{{{xylf 2 12 636 1 'b'}}} {{{xyl 2 12 626 1}}}",
+						"{{{xylf 2 12 609 1 'b'}}} {{{xyl 2 12 599 1}}}",
+						"{{{xylf 2 12 582 1 'b'}}} {{{xyl 2 12 572 1}}}",
+						"{{{xylf 2 12 555 1 'b'}}} {{{xyl 2 12 545 1}}}",
+						"{{{xylf 2 12 528 1 'b'}}} {{{xyl 2 12 518 1}}}",
+						"{{{xylf 2 12 501 1 'b'}}} {{{xyl 2 12 491 1}}}",
+						"{{{xylf 2 12 474 1 'b'}}} {{{xyl 2 12 464 1}}}",
+						"{{{xylf 2 12 447 1 'b'}}} {{{xyl 2 12 437 1}}}",
+						"{{{xylf 2 12 420 1 'b'}}} {{{xyl 2 12 410 1}}}",
+						"{{{xylf 2 12 393 1 'b'}}} {{{xyl 2 12 383 1}}}",
+						"{{{xylf 2 12 366 1 'b'}}} {{{xyl 2 12 356 1}}}",
+						"{{{xylf 2 12 339 1 'b'}}} {{{xyl 2 12 329 1}}}"
 					]
 				}
 			]
@@ -188390,23 +188389,23 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "HOW TO PLAY"
 			},
-			"name": "{{{xlf 2055 0 'an'}}}",
+			"name": "{{{xylf 2 49 218 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 2055 0 'an'}}}"
+					"title": "{{{xylf 2 49 218 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xf 2055 'an'}}}",
+					"title": "{{{xylf 2 49 218 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xlf 2056 2 'tn'}}}",
-								"{{{xlf 2059 2 'tn'}}}",
-								"{{{xlf 2062 2 'tn'}}}"
+								"{{{xylf 2 51 185 3 'nt'}}}",
+								"{{{xylf 2 51 147 3 'nt'}}}",
+								"{{{xylf 2 51 108 3 'nt'}}}"
 							]
 						}
 					]
@@ -188414,15 +188413,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xf 2095 'an'}}}",
+					"title": "{{{xylf 2 248 543 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xlf 2096 1 'x'}}}",
-								"{{{xlf 2098 6 ''}}}",
-								"{{{xlf 2105 1 ''}}}",
-								"{{{xlf 2107 4 'x'}}}"
+								"{{{xylf 2 248 531 2 'x'}}}",
+								"{{{xylf 2 248 519 7 ''}}}",
+								"{{{xylf 2 248 495 2 ''}}}",
+								"{{{xylf 2 248 483 5 'x'}}}"
 							]
 						}
 					]
@@ -188430,13 +188429,13 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xf 2089 'an'}}}",
+					"title": "{{{xylf 2 248 435 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xlf 2090 3 'n'}}}",
-								"[X] {{{xlf 2094 0 'an'}}}"
+								"{{{xylf 2 248 423 4 'n'}}}",
+								"[X] {{{xylf 2 274 388 1 'an'}}}"
 							]
 						}
 					]
@@ -188444,12 +188443,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xf 2083 'an'}}}",
+					"title": "{{{xylf 2 248 327 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 2084 4}}}"
+								"{{{xyl 2 248 315 5}}}"
 							]
 						}
 					]
@@ -188472,16 +188471,16 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Where On Golarion?"
 			},
-			"name": "{{{xlf 3015 0 'an'}}}",
+			"name": "{{{xylf 3 341 615 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 3015 0 'an'}}}"
+					"title": "{{{xylf 3 341 615 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 3016 7}}}"
+						"{{{xyl 3 321 603 8}}}"
 					]
 				}
 			]
@@ -188492,17 +188491,17 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Adventure Background"
 			},
-			"name": "{{{xlf 3024 0 'an'}}}",
+			"name": "{{{xylf 3 72 627 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 3024 0 'an'}}}"
+					"title": "{{{xylf 3 72 627 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 3025 20}}}",
-						"{{{xl 3046 11}}}"
+						"{{{xyl 3 72 615 21}}}",
+						"{{{xyl 3 81 363 12}}}"
 					]
 				}
 			]
@@ -188513,35 +188512,35 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Getting Started"
 			},
-			"name": "{{{xlf 3058 0 'an'}}}",
+			"name": "{{{xylf 3 72 207 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 3058 0 'an'}}}"
+					"title": "{{{xylf 3 72 207 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 3059 1}}}"
+						"{{{xyl 3 72 195 2}}}"
 					]
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 3061 13}}}",
-						"{{{xl 3075 4}}}",
-						"{{{xl 3080 1}}}"
+						"{{{xyl 3 72 159 14}}}",
+						"{{{xyl 3 321 267 5}}}",
+						"{{{xyl 3 321 207 2}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "question",
-					"title": "{{{xlf 3082 0 'nd'}}}",
+					"title": "{{{xylf 3 321 183 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 3083 3}}}"
+								"{{{xyl 3 431 183 4}}}"
 							]
 						}
 					]
@@ -188549,12 +188548,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "question",
-					"title": "{{{xlf 3087 0 'nd'}}}",
+					"title": "{{{xylf 3 321 135 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 3088 5}}}"
+								"{{{xyl 3 397 135 6}}}"
 							]
 						}
 					]
@@ -188562,12 +188561,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "question",
-					"title": "{{{xlf 4014 0 'nd'}}}",
+					"title": "{{{xylf 4 81 687 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 4015 4}}}"
+								"{{{xyl 4 269 687 5}}}"
 							]
 						}
 					]
@@ -188575,20 +188574,20 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "skill-religion",
-					"title": "{{{xlf 4020 0 'nd'}}}",
+					"title": "{{{xylf 4 72 615 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 4021 3}}}"
+								"{{{xyl 4 72 603 4}}}"
 							]
 						},
 						{
 							"type": "statblock",
 							"statblock": [
-								"{{{pxl 4025 11}}}",
-								"{{{pxl 4037 5}}}",
-								"{{{pxl 4043 5}}}"
+								"{{{pxyl 4 72 555 12}}}",
+								"{{{pxyl 4 312 615 6}}}",
+								"{{{pxyl 4 312 555 6}}}"
 							]
 						}
 					]
@@ -188596,18 +188595,18 @@ export class HelyxPFSQuest15
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 4049 12}}}"
+						"{{{xyl 4 321 507 13}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 4062 0 'nd'}}}",
+					"title": "{{{xylf 4 312 339 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 4063 1}}}"
+								"{{{xyl 4 312 327 2}}}"
 							]
 						}
 					]
@@ -188620,22 +188619,22 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Travel to the Site"
 			},
-			"name": "{{{xlf 4065 0 'an'}}}",
+			"name": "{{{xylf 4 312 291 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 4065 0 'an'}}}"
+					"title": "{{{xylf 4 312 291 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 4066 1}}}"
+						"{{{xyl 4 312 279 2}}}"
 					]
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 4068 9}}}"
+						"{{{xyl 4 312 243 10}}}"
 					]
 				}
 			]
@@ -188646,17 +188645,17 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Arriving On Site"
 			},
-			"name": "{{{xlf 4078 0 'an'}}}",
+			"name": "{{{xylf 4 312 99 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 4078 0 'an'}}}"
+					"title": "{{{xylf 4 312 99 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 4079 1}}}{{{xl 6022 5}}}",
-						"{{{xl 6028 6}}}"
+						"{{{xyl 4 312 87 2}}}{{{xyl 6 72 687 6}}}",
+						"{{{xyl 6 81 615 7}}}"
 					]
 				}
 			]
@@ -188667,16 +188666,16 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Netherworld Properties"
 			},
-			"name": "{{{xlf 6008 0 'an'}}}",
+			"name": "{{{xylf 6 326 671 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 6008 0 'an'}}}"
+					"title": "{{{xylf 6 326 671 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 6009 7}}}"
+						"{{{xyl 6 321 651 8}}}"
 					]
 				}
 			]
@@ -188687,35 +188686,35 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "A. The Nether Citadel"
 			},
-			"name": "{{{xlf 6035 0 'an'}}}",
+			"name": "{{{xylf 6 72 519 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 6035 0 'an'}}}"
+					"title": "{{{xylf 6 72 519 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 6036 6}}}"
+						"{{{xyl 6 72 507 7}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "skill-arcana",
-					"title": "{{{xlf 6043 0 'nd'}}}",
+					"title": "{{{xylf 6 72 411 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 6044 3}}}"
+								"{{{xyl 6 72 399 4}}}"
 							]
 						},
 						{
 							"type": "statblock",
 							"statblock": [
-								"{{{pxl 6048 7}}}",
-								"{{{pxl 6056 4}}}",
-								"{{{pxl 6061 4}}}"
+								"{{{pxyl 6 72 351 8}}}",
+								"{{{pxyl 6 72 267 5}}}",
+								"{{{pxyl 6 72 219 5}}}"
 							]
 						}
 					]
@@ -188728,30 +188727,30 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A01] The Entry Hall"
 			},
-			"name": "{{{xlf 6066 0 'anc'}}}",
+			"name": "{{{xylf 6 72 159 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 6066 0 'anc'}}}"
+					"title": "{{{xylf 6 72 159 1 'acn'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 6067 4}}}",
-						"{{{xl 6072 1}}}",
-						"{{{xl 6074 15}}}",
-						"{{{xl 6090 6}}}"
+						"{{{xyl 6 72 147 5}}}",
+						"{{{xyl 6 81 87 2}}}",
+						"{{{xyl 6 312 519 16}}}",
+						"{{{xyl 6 321 375 7}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "treasure",
-					"title": "{{{xlf 6097 0 'nd'}}}",
+					"title": "{{{xylf 6 321 315 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 6098 2}}}"
+								"{{{xyl 6 357 315 3}}}"
 							]
 						}
 					]
@@ -188764,7 +188763,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Shadow Born Stalker"
 			},
-			"name": "{{{xlf 7008 0 'an'}}} [Image]",
+			"name": "{{{xylf 7 103 87 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'shadow-born-stalker.actor'}}}"
 			}
@@ -188775,28 +188774,28 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A02] The Stairs Deeper "
 			},
-			"name": "{{{xlf 6101 0 'anc'}}}",
+			"name": "{{{xylf 6 312 267 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 6101 0 'anc'}}}",
-					"cr": "{{{xlf 6102 0 'n'}}}"
+					"title": "{{{xylf 6 312 267 1 'acn'}}}",
+					"cr": "{{{xylf 6 312 255 1 'n'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 6103 3}}}"
+						"{{{xyl 6 312 243 4}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "encounter",
-					"title": "{{{xlf 6107 0 'nd'}}}",
+					"title": "{{{xylf 6 321 195 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 6108 15}}}"
+								"{{{xyl 6 362 195 16}}}"
 							]
 						}
 					]
@@ -188804,15 +188803,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 6124 0 'nd'}}}",
+					"title": "{{{xylf 6 312 111 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_shadowborn-stalker",
 							"amount": "4",
-							"cr": "{{{slicexlf 6125 2 'n' 24 12}}}",
+							"cr": "{{{slicexylf 6 312 87 3 'n' 24 12}}}",
 							"statblock": [
-								"{{{pxl 6128 0}}}"
+								"{{{pxyl 6 312 75 1}}}"
 							]
 						}
 					]
@@ -188820,15 +188819,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 7064 0 'nd'}}}",
+					"title": "{{{xylf 7 72 687 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_shadowborn-slayer",
 							"amount": "4",
-							"cr": "{{{slicexlf 7065 2 'n' 23 11}}}",
+							"cr": "{{{slicexylf 7 72 663 3 'n' 23 11}}}",
 							"statblock": [
-								"{{{pxl 7068 0}}}"
+								"{{{pxyl 7 72 651 1}}}"
 							]
 						}
 					]
@@ -188841,28 +188840,28 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A03] A Clash Long Forgotten"
 			},
-			"name": "{{{xlf 7069 0 'anc'}}}",
+			"name": "{{{xylf 7 72 627 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 7069 0 'anc'}}}"
+					"title": "{{{xylf 7 72 627 1 'acn'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 7070 1}}}",
-						"{{{xl 7072 8}}}{{{xl 7014 1}}}"
+						"{{{xyl 7 72 615 2}}}",
+						"{{{xyl 7 81 591 9}}}{{{xyl 7 312 687 2}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xlf 7016 0 'nd'}}}",
+					"title": "{{{xylf 7 321 663 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 7017 8}}}"
+								"{{{xyl 7 361 663 9}}}"
 							]
 						}
 					]
@@ -188875,28 +188874,28 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A04] The Pit of Lives Lost                                            Trivial"
 			},
-			"name": "{{{xlf 7026 0 'anc'}}}",
+			"name": "{{{xylf 7 312 543 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 7026 0 'anc'}}}",
-					"cr": "{{{xlf 7027 0 'n'}}}"
+					"title": "{{{xylf 7 312 543 1 'acn'}}}",
+					"cr": "{{{xylf 7 312 531 1 'n'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 7028 8}}}"
+						"{{{xyl 7 312 507 9}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "hazard",
-					"title": "{{{xlf 7037 0 'nd'}}}",
+					"title": "{{{xylf 7 321 387 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 7038 3}}}"
+								"{{{xyl 7 352 387 4}}}"
 							]
 						}
 					]
@@ -188904,14 +188903,14 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 7042 0 'nd'}}}",
+					"title": "{{{xylf 7 312 327 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "hazard",
 							"ref": "pfsq15_pit-of-lives-lost_lvl1-2",
-							"cr": "{{{slicexlf 7043 1 'n' 18 9}}}",
+							"cr": "{{{slicexylf 7 312 303 2 'n' 18 9}}}",
 							"statblock": [
-								"{{{pxl 7045 0}}}"
+								"{{{pxyl 7 312 291 1}}}"
 							]
 						}
 					]
@@ -188919,14 +188918,14 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 7046 0 'nd'}}}",
+					"title": "{{{xylf 7 312 267 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "hazard",
 							"ref": "pfsq15_pit-of-lives-lost_lvl3-4",
-							"cr": "{{{slicexlf 7047 1 'n' 18 9}}}",
+							"cr": "{{{slicexylf 7 312 243 2 'n' 18 9}}}",
 							"statblock": [
-								"{{{pxl 7049 0}}}"
+								"{{{pxyl 7 312 231 1}}}"
 							]
 						}
 					]
@@ -188934,12 +188933,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xlf 7050 0 'nd'}}}",
+					"title": "{{{xylf 7 321 207 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 7051 9}}}"
+								"{{{xyl 7 375 207 10}}}"
 							]
 						}
 					]
@@ -188947,12 +188946,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "treasure",
-					"title": "{{{xlf 7061 0 'nd'}}}",
+					"title": "{{{xylf 7 321 87 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 7062 1}}}{{{xl 8014 3}}}"
+								"{{{xyl 7 357 87 2}}}{{{xyl 8 72 687 4}}}"
 							]
 						}
 					]
@@ -188965,33 +188964,33 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A05] Cavernous Ruins"
 			},
-			"name": "{{{xlf 8018 0 'anc'}}}",
+			"name": "{{{xylf 8 72 627 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 8018 0 'anc'}}}"
+					"title": "{{{xylf 8 72 627 1 'acn'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 8019 4}}}"
+						"{{{xyl 8 72 603 5}}}"
 					]
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 8024 5}}}"
+						"{{{xyl 8 81 531 6}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xlf 8030 0 'nd'}}}",
+					"title": "{{{xylf 8 321 663 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 8031 6}}}"
+								"{{{xyl 8 359 663 7}}}"
 							]
 						}
 					]
@@ -189004,33 +189003,33 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A06] The Antechamber"
 			},
-			"name": "{{{xlf 8038 0 'anc'}}}",
+			"name": "{{{xylf 8 312 567 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 8038 0 'anc'}}}"
+					"title": "{{{xylf 8 312 567 1 'acn'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 8039 7}}}"
+						"{{{xyl 8 312 543 8}}}"
 					]
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 8047 12}}}"
+						"{{{xyl 8 321 435 13}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "treasure",
-					"title": "{{{xlf 8060 0 'nd'}}}",
+					"title": "{{{xylf 8 321 351 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 8061 2}}}"
+								"{{{xyl 8 357 351 3}}}"
 							]
 						}
 					]
@@ -189043,34 +189042,34 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A07] The Ladder to Oblivion"
 			},
-			"name": "{{{xlf 8064 0 'anc'}}}",
+			"name": "{{{xylf 8 312 303 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 8064 0 'anc'}}}",
-					"cr": "{{{xlf 8066 0 'n'}}}"
+					"title": "{{{xylf 8 312 303 1 'acn'}}}",
+					"cr": "{{{xylf 8 314 291 1 'n'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 8067 5}}}"
+						"{{{xyl 8 318 267 6}}}"
 					]
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 8073 9}}}"
+						"{{{xyl 8 321 183 10}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "encounter",
-					"title": "{{{xlf 8083 0 'nd'}}}",
+					"title": "{{{xylf 8 321 111 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 8084 3}}}{{{xl 9013 3}}}"
+								"{{{xyl 8 362 111 4}}}{{{xyl 9 72 687 4}}}"
 							]
 						}
 					]
@@ -189078,15 +189077,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 9017 0 'nd'}}}",
+					"title": "{{{xylf 9 72 627 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_arisen-shadow-pixie",
 							"amount": "2",
-							"cr": "{{{xlf 9020 0 'n'}}}",
+							"cr": "{{{xylf 9 256 603 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9021 0}}}"
+								"{{{pxyl 9 72 591 1}}}"
 							]
 						}
 					]
@@ -189094,15 +189093,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 9022 0 'nd'}}}",
+					"title": "{{{xylf 9 72 567 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_arisen-umbral-pixie",
 							"amount": "2",
-							"cr": "{{{xlf 9025 0 'n'}}}",
+							"cr": "{{{xylf 9 255 543 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9026 0}}}"
+								"{{{pxyl 9 72 531 1}}}"
 							]
 						}
 					]
@@ -189110,13 +189109,13 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xlf 9027 0 'nd'}}}",
+					"title": "{{{xylf 9 81 507 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 9028 6}}}",
-								"{{{xl 9035 4}}}"
+								"{{{xyl 9 134 507 7}}}",
+								"{{{xyl 9 312 627 5}}}"
 							]
 						}
 					]
@@ -189129,7 +189128,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Alystair Caskwater "
 			},
-			"name": "{{{xlf 8008 0 'an'}}} [Image]",
+			"name": "{{{xylf 8 108 75 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'alystair-caskwater.actor'}}}"
 			}
@@ -189140,7 +189139,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Skeletal Guard"
 			},
-			"name": "{{{xlf 9082 0 'an'}}} [Image]",
+			"name": "{{{xylf 9 119 87 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'skeletal-guard.actor'}}}"
 			}
@@ -189151,29 +189150,29 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A08] The Ritual Chamber"
 			},
-			"name": "{{{xlf 9040 0 'anc'}}}",
+			"name": "{{{xylf 9 312 579 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 9040 0 'anc'}}}",
-					"cr": "{{{xlf 9041 0 'n'}}}"
+					"title": "{{{xylf 9 312 579 1 'acn'}}}",
+					"cr": "{{{xylf 9 312 567 1 'n'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 9042 8}}}",
-						"{{{xl 9051 3}}}"
+						"{{{xyl 9 312 543 9}}}",
+						"{{{xyl 9 321 435 4}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "encounter",
-					"title": "{{{xlf 9055 0 'nd'}}}",
+					"title": "{{{xylf 9 321 375 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 9056 5}}}"
+								"{{{xyl 9 362 375 6}}}"
 							]
 						}
 					]
@@ -189181,22 +189180,22 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 9062 0 'nd'}}}",
+					"title": "{{{xylf 9 312 315 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_alystair_lvl1-2",
-							"cr": "{{{xlf 9064 0 'n'}}}",
+							"cr": "{{{xylf 9 492 291 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9065 0}}}"
+								"{{{pxyl 9 312 279 1}}}"
 							]
 						},
 						{
 							"type": "creature",
 							"ref": "pfsq15_skeleton-guard",
-							"cr": "{{{xlf 9067 0 'n'}}}",
+							"cr": "{{{xylf 9 492 255 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9068 0}}}"
+								"{{{pxyl 9 312 243 1}}}"
 							]
 						}
 					]
@@ -189204,22 +189203,22 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "bylevel",
-					"title": "{{{xlf 9069 0 'nd'}}}",
+					"title": "{{{xylf 9 312 219 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "creature",
 							"ref": "pfsq15_alystair_lvl1-2",
-							"cr": "{{{xlf 9071 0 'n'}}}",
+							"cr": "{{{xylf 9 494 195 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9072 0}}}"
+								"{{{pxyl 9 312 183 1}}}"
 							]
 						},
 						{
 							"type": "creature",
 							"ref": "pfsq15_weak-shadow-draugr",
-							"cr": "{{{xlf 9074 0 'n'}}}",
+							"cr": "{{{xylf 9 495 159 1 'n'}}}",
 							"statblock": [
-								"{{{pxl 9075 0}}}"
+								"{{{pxyl 9 312 147 1}}}"
 							]
 						}
 					]
@@ -189227,12 +189226,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "development",
-					"title": "{{{xlf 9076 0 'nd'}}}",
+					"title": "{{{xylf 9 321 123 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 9077 4}}}"
+								"{{{xyl 9 374 123 5}}}"
 							]
 						}
 					]
@@ -189240,12 +189239,12 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "treasure",
-					"title": "{{{xlf 10013 0 'nd'}}}",
+					"title": "{{{xylf 10 81 675 1 'dn'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 10014 14}}}"
+								"{{{xyl 10 118 675 15}}}"
 							]
 						}
 					]
@@ -189258,16 +189257,16 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A09] The Burial Chamber"
 			},
-			"name": "{{{xlf 10029 0 'anc'}}}",
+			"name": "{{{xylf 10 72 507 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 10029 0 'anc'}}}"
+					"title": "{{{xylf 10 72 507 1 'acn'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 10030 3}}}"
+						"{{{xyl 10 72 483 4}}}"
 					]
 				}
 			]
@@ -189278,22 +189277,22 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "[A10] The Way Home"
 			},
-			"name": "{{{xlf 10034 0 'anc'}}}",
+			"name": "{{{xylf 10 72 411 1 'acn'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 10034 0 'anc'}}}"
+					"title": "{{{xylf 10 72 411 1 'acn'}}}"
 				},
 				{
 					"type": "read-section",
 					"paragraphs": [
-						"{{{xl 10035 3}}}"
+						"{{{xyl 10 72 387 4}}}"
 					]
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 10039 3}}}"
+						"{{{xyl 10 81 327 4}}}"
 					]
 				}
 			]
@@ -189304,27 +189303,27 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Conclusion"
 			},
-			"name": "{{{xlf 10043 0 'an'}}}",
+			"name": "{{{xylf 10 312 675 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 10043 0 'an'}}}"
+					"title": "{{{xylf 10 312 675 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 10044 14}}}"
+						"{{{xyl 10 312 663 15}}}"
 					]
 				},
 				{
 					"type": "section",
 					"section": "success",
-					"title": "{{{xlf 10059 0 'an'}}}",
+					"title": "{{{xylf 10 312 471 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 10060 2}}}"
+								"{{{xyl 10 312 459 3}}}"
 							]
 						}
 					]
@@ -189339,7 +189338,7 @@ export class HelyxPFSQuest15
 		"type": "JournalEntry",
 		"target": "pfsq15_journals"
 	},
-	"name": "02 {{{xlf 11013 0 'an'}}}",
+	"name": "02 {{{xylf 11 72 687 1 'an'}}}",
 	"pages": [
 		{
 			"helyx": {
@@ -189347,17 +189346,17 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Appendix 1: Level 1–2 Encounters"
 			},
-			"name": "{{{xlf 11013 0 'an'}}}",
+			"name": "{{{xylf 11 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 11013 0 'an'}}}"
+					"title": "{{{xylf 11 72 687 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 11014 4}}}",
-						"{{{xl 11019 4}}}"
+						"{{{xyl 11 72 675 5}}}",
+						"{{{xyl 11 81 615 5}}}"
 					]
 				}
 			]
@@ -189368,25 +189367,25 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A2 (levels 1–2)"
 			},
-			"name": "{{{xlf 11024 0 'an'}}}",
+			"name": "{{{xylf 11 72 543 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 11024 0 'an'}}}"
+					"title": "{{{xylf 11 72 543 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 11156 0 'an'}}}",
+					"title": "{{{xylf 11 339 682 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 11157 2}}}",
-								"{{{xl 11160 2}}}",
-								"{{{xl 11163 2}}}",
-								"{{{xl 11166 2}}}",
-								"{{{xl 11169 2}}}"
+								"{{{xyl 11 330 663 3}}}",
+								"{{{xyl 11 330 627 3}}}",
+								"{{{xyl 11 330 603 3}}}",
+								"{{{xyl 11 330 579 3}}}",
+								"{{{xyl 11 330 555 3}}}"
 							]
 						}
 					]
@@ -189395,42 +189394,42 @@ export class HelyxPFSQuest15
 					"type": "creature",
 					"ref": "pfsq15_shadowborn-stalker",
 					"amount": "4",
-					"cr": "{{{slicexlf 11025 2 'n' 24 12}}}",
-					"tags": "{{{pf2tags 11028 'uncommon' 11029 'alignment' 11030 'size' 11031 'ancestry'}}}",
+					"cr": "{{{slicexylf 11 72 519 3 'n' 24 12}}}",
+					"tags": "{{{xytags 11 77 506 'uncommon'}}}{{{xytags 11 116 506 'alignment'}}}{{{xytags 11 132 506 'size'}}}{{{xytags 11 162 506 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 11032 1}}}",
-						"{{{pxl 11034 1}}}",
-						"{{{pxl 11036 1}}}",
-						"{{{pxl 11038 11}}}",
-						"{{{pxl 11050 1}}}<hr/>",
-						"{{{pxl 11052 7}}}",
-						"{{{pxl 11060 6}}}<hr/>",
-						"{{{pxl 11067 1}}}",
-						"{{{pxl 11069 6}}}",
-						"{{{pxl 11076 5}}}",
-						"{{{pxl 11082 5}}}",
-						"{{{pxl 11088 2}}}"
+						"{{{pxyl 11 72 495 2}}}",
+						"{{{pxyl 11 72 483 2}}}",
+						"{{{pxyl 11 72 471 2}}}",
+						"{{{pxyl 11 72 459 12}}}",
+						"{{{pxyl 11 72 447 2}}}<hr/>",
+						"{{{pxyl 11 72 435 8}}}",
+						"{{{pxyl 11 72 423 7}}}<hr/>",
+						"{{{pxyl 11 72 399 2}}}",
+						"{{{pxyl 11 72 387 7}}}",
+						"{{{pxyl 11 72 363 6}}}",
+						"{{{pxyl 11 72 351 6}}}",
+						"{{{pxyl 11 72 339 3}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_elite-shadowborn-stalker",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 11091 2 'n' 29 11}}}",
-					"tags": "{{{pf2tags 11094 'uncommon' 11095 'alignment' 11096 'size' 11097 'ancestry'}}}",
+					"cr": "{{{slicexylf 11 312 495 3 'n' 29 11}}}",
+					"tags": "{{{xytags 11 317 482 'uncommon'}}}{{{xytags 11 355 482 'alignment'}}}{{{xytags 11 371 482 'size'}}}{{{xytags 11 401 482 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 11098 1}}}",
-						"{{{pxl 11100 1}}}",
-						"{{{pxl 11102 1}}}",
-						"{{{pxl 11104 11}}}",
-						"{{{pxl 11116 1}}}<hr/>",
-						"{{{pxl 11118 7}}}",
-						"{{{pxl 11126 6}}}<hr/>",
-						"{{{pxl 11133 1}}}",
-						"{{{pxl 11135 5}}}",
-						"{{{pxl 11141 5}}}",
-						"{{{pxl 11147 5}}}",
-						"{{{pxl 11153 2}}}"
+						"{{{pxyl 11 312 471 2}}}",
+						"{{{pxyl 11 312 459 2}}}",
+						"{{{pxyl 11 312 447 2}}}",
+						"{{{pxyl 11 312 435 12}}}",
+						"{{{pxyl 11 312 423 2}}}<hr/>",
+						"{{{pxyl 11 312 411 8}}}",
+						"{{{pxyl 11 312 399 7}}}<hr/>",
+						"{{{pxyl 11 312 375 2}}}",
+						"{{{pxyl 11 312 363 6}}}",
+						"{{{pxyl 11 312 339 6}}}",
+						"{{{pxyl 11 312 327 6}}}",
+						"{{{pxyl 11 312 315 3}}}"
 					]
 				}
 			]
@@ -189441,26 +189440,26 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A4 (levels 1–2)"
 			},
-			"name": "{{{xlf 12013 0 'an'}}}",
+			"name": "{{{xylf 12 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 12013 0 'an'}}}"
+					"title": "{{{xylf 12 72 687 1 'an'}}}"
 				},
 				{
 					"type": "hazard",
 					"ref": "pfsq15_pit-of-lives-lost_lvl1-2",
-					"cr": "{{{slicexlf 12014 1 'n' 18 9}}}",
-					"tags": "{{{pf2tags 12016 'rare' 12017 'ancestry' 12018 'ancestry'}}}",
+					"cr": "{{{slicexylf 12 72 663 2 'n' 18 9}}}",
+					"tags": "{{{xytags 12 78 650 'rare'}}}{{{xytags 12 100 650 'ancestry'}}}{{{xytags 12 133 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 12019 1}}}",
-						"{{{pxl 12021 3}}}<hr/>",
-						"{{{pxl 12025 4}}}",
-						"{{{pxl 12030 5}}}",
-						"{{{pxl 12036 6}}}",
-						"{{{pxl 12043 14}}}",
-						"{{{details 'pxl 12058 1' 'pxl 12060 1' 'pxl 12062 3' 'pxl 12066 3'}}}<hr/>",
-						"{{{pxl 12070 1}}}"
+						"{{{pxyl 12 72 639 2}}}",
+						"{{{pxyl 12 72 627 4}}}<hr/>",
+						"{{{pxyl 12 72 591 5}}}",
+						"{{{pxyl 12 72 543 6}}}",
+						"{{{pxyl 12 72 531 7}}}",
+						"{{{pxyl 12 72 507 15}}}",
+						"{{{helyx 'details' 1}}}{{{pxyl 12 81 411 2}}}{{{pxyl 12 81 399 2}}}{{{pxyl 12 81 387 4}}}{{{pxyl 12 81 351 4}}}{{{helyx 'details' 0}}}<hr/>",
+						"{{{pxyl 12 72 315 2}}}"
 					]
 				}
 			]
@@ -189471,25 +189470,25 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A7 (levels 1–2)"
 			},
-			"name": "{{{xlf 13013 0 'an'}}}",
+			"name": "{{{xylf 13 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 13013 0 'an'}}}"
+					"title": "{{{xylf 13 72 687 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 13171 0 'an'}}}",
+					"title": "{{{xylf 13 340 665 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 13172 2}}}",
-								"{{{xl 13175 2}}}",
-								"{{{xl 13178 2}}}",
-								"{{{xl 13181 2}}}",
-								"{{{xl 13184 3}}}"
+								"{{{xyl 13 321 651 3}}}",
+								"{{{xyl 13 330 615 3}}}",
+								"{{{xyl 13 330 591 3}}}",
+								"{{{xyl 13 330 567 3}}}",
+								"{{{xyl 13 330 543 4}}}"
 							]
 						}
 					]
@@ -189498,42 +189497,42 @@ export class HelyxPFSQuest15
 					"type": "creature",
 					"ref": "pfsq15_arisen-shadow-pixie",
 					"amount": "2",
-					"cr": "{{{slicexlf 13014 2 'n' 25 11}}}",
-					"tags": "{{{pf2tags 13017 'rare' 13018 'alignment' 13019 'size' 13020 'ancestry' 13021 'ancestry' 13022 'ancestry' 13023 'ancestry'}}}",
+					"cr": "{{{slicexylf 13 72 663 3 'n' 25 11}}}",
+					"tags": "{{{xytags 13 78 650 'rare'}}}{{{xytags 13 99 650 'alignment'}}}{{{xytags 13 114 650 'size'}}}{{{xytags 13 140 650 'ancestry'}}}{{{xytags 13 159 650 'ancestry'}}}{{{xytags 13 190 650 'ancestry'}}}{{{xytags 13 216 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 13024 1}}}",
-						"{{{pxl 13026 1}}}",
-						"{{{pxl 13028 1}}}",
-						"{{{pxl 13030 11}}}",
-						"{{{pxl 13042 1}}}",
-						"{{{pxl 13044 10}}}<hr/>",
-						"{{{pxl 13055 7}}}",
-						"{{{pxl 13063 7}}}<hr/>",
-						"{{{pxl 13071 1}}}",
-						"{{{pxl 13073 6}}}",
-						"{{{pxl 13080 6}}}",
-						"{{{pxl 13087 5}}}"
+						"{{{pxyl 13 72 639 2}}}",
+						"{{{pxyl 13 72 627 2}}}",
+						"{{{pxyl 13 72 615 2}}}",
+						"{{{pxyl 13 72 603 12}}}",
+						"{{{pxyl 13 72 591 2}}}",
+						"{{{pxyl 13 72 579 11}}}<hr/>",
+						"{{{pxyl 13 72 483 8}}}",
+						"{{{pxyl 13 72 471 8}}}<hr/>",
+						"{{{pxyl 13 72 435 2}}}",
+						"{{{pxyl 13 72 423 7}}}",
+						"{{{pxyl 13 72 399 7}}}",
+						"{{{pxyl 13 72 375 6}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_elite-arisen-shadow-pixie",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 13093 2 'n' 23 11}}}",
-					"tags": "{{{pf2tags 13096 'rare' 13097 'alignment' 13098 'size' 13099 'ancestry' 13100 'ancestry' 13101 'ancestry' 13102 'ancestry'}}}",
+					"cr": "{{{slicexylf 13 312 471 3 'n' 23 11}}}",
+					"tags": "{{{xytags 13 317 458 'rare'}}}{{{xytags 13 339 458 'alignment'}}}{{{xytags 13 353 458 'size'}}}{{{xytags 13 380 458 'ancestry'}}}{{{xytags 13 399 458 'ancestry'}}}{{{xytags 13 429 458 'ancestry'}}}{{{xytags 13 455 458 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 13103 1}}}",
-						"{{{pxl 13105 1}}}",
-						"{{{pxl 13107 1}}}",
-						"{{{pxl 13109 11}}}",
-						"{{{pxl 13121 1}}}",
-						"{{{pxl 13123 10}}}<hr/>",
-						"{{{pxl 13134 7}}}",
-						"{{{pxl 13142 7}}}<hr/>",
-						"{{{pxl 13150 1}}}",
-						"{{{pxl 13152 5}}}",
-						"{{{pxl 13158 6}}}",
-						"{{{pxl 13165 5}}}"
+						"{{{pxyl 13 312 447 2}}}",
+						"{{{pxyl 13 312 435 2}}}",
+						"{{{pxyl 13 312 423 2}}}",
+						"{{{pxyl 13 312 411 12}}}",
+						"{{{pxyl 13 312 399 2}}}",
+						"{{{pxyl 13 312 387 11}}}<hr/>",
+						"{{{pxyl 13 312 291 8}}}",
+						"{{{pxyl 13 312 279 8}}}<hr/>",
+						"{{{pxyl 13 312 243 2}}}",
+						"{{{pxyl 13 312 231 6}}}",
+						"{{{pxyl 13 312 207 7}}}",
+						"{{{pxyl 13 312 183 6}}}"
 					]
 				}
 			]
@@ -189544,25 +189543,25 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A8 (levels 1–2)"
 			},
-			"name": "{{{xlf 14013 0 'an'}}}",
+			"name": "{{{xylf 14 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 14013 0 'an'}}}"
+					"title": "{{{xylf 14 72 687 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 13171 0 'an'}}}",
+					"title": "{{{xylf 13 340 665 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 14232 2}}}",
-								"{{{xl 14235 2}}}",
-								"{{{xl 14238 3}}}",
-								"{{{xl 14242 4}}}",
-								"{{{xl 14247 3}}}"
+								"{{{xyl 14 321 651 3}}}",
+								"{{{xyl 14 330 615 3}}}",
+								"{{{xyl 14 330 591 4}}}",
+								"{{{xyl 14 330 555 5}}}",
+								"{{{xyl 14 330 507 4}}}"
 							]
 						}
 					]
@@ -189570,85 +189569,85 @@ export class HelyxPFSQuest15
 				{
 					"type": "creature",
 					"ref": "pfsq15_alystair_lvl1-2",
-					"cr": "{{{slicexlf 14014 1 'n' 19 11}}}",
-					"tags": "{{{pf2tags 14016 'unique' 14017 'alignment' 14018 'size' 14019 'ancestry' 14020 'ancestry'}}}",
+					"cr": "{{{slicexylf 14 72 663 2 'n' 19 11}}}",
+					"tags": "{{{xytags 14 78 650 'unique'}}}{{{xytags 14 105 650 'alignment'}}}{{{xytags 14 120 650 'size'}}}{{{xytags 14 150 650 'ancestry'}}}{{{xytags 14 179 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 14021 2}}}",
-						"{{{pxl 14024 1}}}",
-						"{{{pxl 14026 1}}}",
-						"{{{pxl 14028 2}}}",
-						"{{{pxl 14031 11}}}",
-						"{{{pxl 14043 1}}}<hr/>",
-						"{{{pxl 14045 7}}}",
-						"{{{pxl 14053 8}}}",
-						"{{{pxl 14062 6}}}<hr/>",
-						"{{{pxl 14069 1}}}",
-						"{{{pxl 14071 6}}}",
-						"{{{pxl 14078 6}}}",
-						"{{{pxl 14085 6}}}",
-						"{{{pxl 14092 8}}}"
+						"{{{pxyl 14 72 639 3}}}",
+						"{{{pxyl 14 72 627 2}}}",
+						"{{{pxyl 14 72 615 2}}}",
+						"{{{pxyl 14 72 603 3}}}",
+						"{{{pxyl 14 72 579 12}}}",
+						"{{{pxyl 14 72 567 2}}}<hr/>",
+						"{{{pxyl 14 72 555 8}}}",
+						"{{{pxyl 14 72 543 9}}}",
+						"{{{pxyl 14 72 507 7}}}<hr/>",
+						"{{{pxyl 14 72 459 2}}}",
+						"{{{pxyl 14 72 447 7}}}",
+						"{{{pxyl 14 72 423 7}}}",
+						"{{{pxyl 14 72 399 7}}}",
+						"{{{pxyl 14 72 351 9}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_skeleton-guard",
-					"cr": "{{{slicexlf 14101 1 'n' 15 12}}}",
-					"tags": "{{{pf2tags 14103 'alignment' 14104 'size' 14105 'ancestry' 14106 'ancestry' 14107 'ancestry'}}}",
+					"cr": "{{{slicexylf 14 72 267 2 'n' 15 12}}}",
+					"tags": "{{{xytags 14 78 254 'alignment'}}}{{{xytags 14 94 254 'size'}}}{{{xytags 14 124 254 'ancestry'}}}{{{xytags 14 158 254 'ancestry'}}}{{{xytags 14 192 254 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 14108 1}}}",
-						"{{{pxl 14110 1}}}",
-						"{{{pxl 14112 1}}}",
-						"{{{pxl 14114 11}}}",
-						"{{{pxl 14126 1}}}<hr/>",
-						"{{{pxl 14128 7}}}",
-						"{{{pxl 14136 7}}}<hr/>",
-						"{{{pxl 14144 1}}}",
-						"{{{pxl 14146 5}}}",
-						"{{{pxl 14152 5}}}",
-						"{{{pxl 14158 6}}}"
+						"{{{pxyl 14 72 243 2}}}",
+						"{{{pxyl 14 72 231 2}}}",
+						"{{{pxyl 14 72 219 2}}}",
+						"{{{pxyl 14 72 207 12}}}",
+						"{{{pxyl 14 72 195 2}}}<hr/>",
+						"{{{pxyl 14 72 183 8}}}",
+						"{{{pxyl 14 72 171 8}}}<hr/>",
+						"{{{pxyl 14 72 135 2}}}",
+						"{{{pxyl 14 72 123 6}}}",
+						"{{{pxyl 14 72 111 6}}}",
+						"{{{pxyl 14 72 99 7}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_elite-skeleton-guard",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 14165 2 'n' 25 11}}}",
-					"tags": "{{{pf2tags 14168 'uncommon' 14169 'alignment' 14170 'size' 14171 'ancestry' 14172 'ancestry' 14173 'ancestry'}}}",
+					"cr": "{{{slicexylf 14 312 423 3 'n' 25 11}}}",
+					"tags": "{{{xytags 14 317 410 'uncommon'}}}{{{xytags 14 355 410 'alignment'}}}{{{xytags 14 371 410 'size'}}}{{{xytags 14 401 410 'ancestry'}}}{{{xytags 14 435 410 'ancestry'}}}{{{xytags 14 469 410 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 14174 1}}}",
-						"{{{pxl 14176 1}}}",
-						"{{{pxl 14178 1}}}",
-						"{{{pxl 14180 11}}}",
-						"{{{pxl 14192 1}}}<hr/>",
-						"{{{pxl 14194 7}}}",
-						"{{{pxl 14202 7}}}<hr/>",
-						"{{{pxl 14210 1}}}",
-						"{{{pxl 14212 5}}}",
-						"{{{pxl 14218 5}}}",
-						"{{{pxl 14224 6}}}"
+						"{{{pxyl 14 312 399 2}}}",
+						"{{{pxyl 14 312 387 2}}}",
+						"{{{pxyl 14 312 375 2}}}",
+						"{{{pxyl 14 312 363 12}}}",
+						"{{{pxyl 14 312 351 2}}}<hr/>",
+						"{{{pxyl 14 312 339 8}}}",
+						"{{{pxyl 14 312 327 8}}}<hr/>",
+						"{{{pxyl 14 312 291 2}}}",
+						"{{{pxyl 14 312 279 6}}}",
+						"{{{pxyl 14 312 267 6}}}",
+						"{{{pxyl 14 312 255 7}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_vengeful-alystair_lvl1-2",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 15013 2 'n' 32 11}}}",
-					"tags": "{{{pf2tags 15016 'unique' 15017 'alignment' 15018 'size' 15019 'ancestry' 15020 'ancestry'}}}",
+					"cr": "{{{slicexylf 15 72 687 3 'n' 32 11}}}",
+					"tags": "{{{xytags 15 78 674 'unique'}}}{{{xytags 15 105 674 'alignment'}}}{{{xytags 15 120 674 'size'}}}{{{xytags 15 150 674 'ancestry'}}}{{{xytags 15 179 674 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 15021 2}}}",
-						"{{{pxl 15024 1}}}",
-						"{{{pxl 15026 1}}}",
-						"{{{pxl 15028 2}}}",
-						"{{{pxl 15031 11}}}",
-						"{{{pxl 15043 1}}}<hr/>",
-						"{{{pxl 15045 7}}}",
-						"{{{pxl 15053 8}}}",
-						"{{{pxl 15062 6}}}<hr/>",
-						"{{{pxl 15069 1}}}",
-						"{{{pxl 15071 6}}}",
-						"{{{pxl 15078 6}}}",
-						"{{{pxl 15085 6}}}",
-						"{{{pxl 15092 8}}}"
+						"{{{pxyl 15 72 663 3}}}",
+						"{{{pxyl 15 72 651 2}}}",
+						"{{{pxyl 15 72 639 2}}}",
+						"{{{pxyl 15 72 627 3}}}",
+						"{{{pxyl 15 72 603 12}}}",
+						"{{{pxyl 15 72 591 2}}}<hr/>",
+						"{{{pxyl 15 72 579 8}}}",
+						"{{{pxyl 15 72 567 9}}}",
+						"{{{pxyl 15 72 531 7}}}<hr/>",
+						"{{{pxyl 15 72 483 2}}}",
+						"{{{pxyl 15 72 471 7}}}",
+						"{{{pxyl 15 72 447 7}}}",
+						"{{{pxyl 15 72 423 7}}}",
+						"{{{pxyl 15 72 375 9}}}"
 					]
 				}
 			]
@@ -189661,7 +189660,7 @@ export class HelyxPFSQuest15
 		"type": "JournalEntry",
 		"target": "pfsq15_journals"
 	},
-	"name": "02 {{{xlf 16013 1 'an'}}}",
+	"name": "02 {{{xylf 16 72 687 2 'an'}}}",
 	"pages": [
 		{
 			"helyx": {
@@ -189669,17 +189668,17 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Appendix 2: Level 3–4 Encounters"
 			},
-			"name": "{{{xlf 16013 1 'an'}}}",
+			"name": "{{{xylf 16 72 687 2 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 16013 1 'an'}}}"
+					"title": "{{{xylf 16 72 687 2 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 16015 4}}}",
-						"{{{xl 16020 4}}}"
+						"{{{xyl 16 72 675 5}}}",
+						"{{{xyl 16 81 615 5}}}"
 					]
 				}
 			]
@@ -189690,24 +189689,24 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A2 (levels 1–2)"
 			},
-			"name": "{{{xlf 16025 0 'an'}}}",
+			"name": "{{{xylf 16 72 543 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 16025 0 'an'}}}"
+					"title": "{{{xylf 16 72 543 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 16160 0 'an'}}}",
+					"title": "{{{xylf 16 339 671 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 16161 2}}}",
-								"{{{xl 16164 2}}}",
-								"{{{xl 16167 2}}}",
-								"{{{xl 16170 5}}}"
+								"{{{xyl 16 321 651 3}}}",
+								"{{{xyl 16 330 615 3}}}",
+								"{{{xyl 16 330 591 3}}}",
+								"{{{xyl 16 330 567 6}}}"
 							]
 						}
 					]
@@ -189716,42 +189715,42 @@ export class HelyxPFSQuest15
 					"type": "creature",
 					"ref": "pfsq15_shadowborn-slayer",
 					"amount": "4",
-					"cr": "{{{xlf 16028 0 'n'}}}",
-					"tags": "{{{pf2tags 16029 'uncommon' 16030 'alignment' 16031 'size' 16032 'ancestry'}}}",
+					"cr": "{{{xylf 16 238 519 1 'n'}}}",
+					"tags": "{{{xytags 16 77 506 'uncommon'}}}{{{xytags 16 116 506 'alignment'}}}{{{xytags 16 132 506 'size'}}}{{{xytags 16 162 506 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 16033 1}}}",
-						"{{{pxl 16035 1}}}",
-						"{{{pxl 16037 1}}}",
-						"{{{pxl 16039 11}}}",
-						"{{{pxl 16051 1}}}<hr/>",
-						"{{{pxl 16053 7}}}",
-						"{{{pxl 16061 6}}}<hr/>",
-						"{{{pxl 16068 1}}}",
-						"{{{pxl 16070 6}}}",
-						"{{{pxl 16077 5}}}",
-						"{{{pxl 16083 5}}}",
-						"{{{pxl 16089 4}}}"
+						"{{{pxyl 16 72 495 2}}}",
+						"{{{pxyl 16 72 483 2}}}",
+						"{{{pxyl 16 72 471 2}}}",
+						"{{{pxyl 16 72 459 12}}}",
+						"{{{pxyl 16 72 447 2}}}<hr/>",
+						"{{{pxyl 16 72 435 8}}}",
+						"{{{pxyl 16 72 423 7}}}<hr/>",
+						"{{{pxyl 16 72 399 2}}}",
+						"{{{pxyl 16 72 387 7}}}",
+						"{{{pxyl 16 72 363 6}}}",
+						"{{{pxyl 16 72 351 6}}}",
+						"{{{pxyl 16 72 339 5}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_elite-shadowborn-slayer",
 					"amount": "[O]",
-					"cr": "{{{xlf 16096 0 'n'}}}",
-					"tags": "{{{pf2tags 16097 'uncommon' 16098 'alignment' 16099 'size' 16100 'ancestry'}}}",
+					"cr": "{{{xylf 16 477 483 1 'n'}}}",
+					"tags": "{{{xytags 16 317 470 'uncommon'}}}{{{xytags 16 355 470 'alignment'}}}{{{xytags 16 371 470 'size'}}}{{{xytags 16 401 470 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 16101 1}}}",
-						"{{{pxl 16103 1}}}",
-						"{{{pxl 16105 1}}}",
-						"{{{pxl 16107 11}}}",
-						"{{{pxl 16119 1}}}<hr/>",
-						"{{{pxl 16121 7}}}",
-						"{{{pxl 16129 6}}}<hr/>",
-						"{{{pxl 16136 1}}}",
-						"{{{pxl 16138 6}}}",
-						"{{{pxl 16145 5}}}",
-						"{{{pxl 16151 5}}}",
-						"{{{pxl 16157 2}}}"
+						"{{{pxyl 16 312 459 2}}}",
+						"{{{pxyl 16 312 447 2}}}",
+						"{{{pxyl 16 312 435 2}}}",
+						"{{{pxyl 16 312 423 12}}}",
+						"{{{pxyl 16 312 411 2}}}<hr/>",
+						"{{{pxyl 16 312 399 8}}}",
+						"{{{pxyl 16 312 387 7}}}<hr/>",
+						"{{{pxyl 16 312 363 2}}}",
+						"{{{pxyl 16 312 351 7}}}",
+						"{{{pxyl 16 312 327 6}}}",
+						"{{{pxyl 16 312 315 6}}}",
+						"{{{pxyl 16 312 303 3}}}"
 					]
 				}
 			]
@@ -189762,26 +189761,26 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A4 (levels 3–4)"
 			},
-			"name": "{{{xlf 17013 0 'an'}}}",
+			"name": "{{{xylf 17 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 17013 0 'an'}}}"
+					"title": "{{{xylf 17 72 687 1 'an'}}}"
 				},
 				{
 					"type": "hazard",
 					"ref": "pfsq15_pit-of-lives-lost_lvl3-4",
-					"cr": "{{{slicexlf 17014 1 'n' 18 9}}}",
-					"tags": "{{{pf2tags 17016 'rare' 17017 'ancestry' 17018 'ancestry'}}}",
+					"cr": "{{{slicexylf 17 72 663 2 'n' 18 9}}}",
+					"tags": "{{{xytags 17 78 650 'rare'}}}{{{xytags 17 100 650 'ancestry'}}}{{{xytags 17 133 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 17019 1}}}",
-						"{{{pxl 17021 3}}}<hr/>",
-						"{{{pxl 17025 4}}}",
-						"{{{pxl 17030 5}}}",
-						"{{{pxl 17036 6}}}",
-						"{{{pxl 17043 14}}}",
-						"{{{details 'pxl 17058 1' 'pxl 17060 1' 'pxl 17062 3' 'pxl 17066 3'}}}<hr/>",
-						"{{{pxl 17070 1}}}"
+						"{{{pxyl 17 72 639 2}}}",
+						"{{{pxyl 17 72 627 4}}}<hr/>",
+						"{{{pxyl 17 72 591 5}}}",
+						"{{{pxyl 17 72 543 6}}}",
+						"{{{pxyl 17 72 531 7}}}",
+						"{{{pxyl 17 72 507 15}}}",
+						"{{{helyx 'details' 1}}}{{{pxyl 17 81 411 2}}}{{{pxyl 17 81 399 2}}}{{{pxyl 17 81 387 4}}}{{{pxyl 17 81 351 4}}}{{{helyx 'details' 0}}}<hr/>",
+						"{{{pxyl 17 72 315 2}}}"
 					]
 				}
 			]
@@ -189792,25 +189791,25 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A7 (levels 3–4)"
 			},
-			"name": "{{{xlf 18013 0 'an'}}}",
+			"name": "{{{xylf 18 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 18013 0 'an'}}}"
+					"title": "{{{xylf 18 72 687 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 18092 0 'an'}}}",
+					"title": "{{{xylf 18 340 684 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 18093 2}}}",
-								"{{{xl 18096 2}}}",
-								"{{{xl 18099 2}}}",
-								"{{{xl 18102 2}}}",
-								"{{{xl 18105 3}}}"
+								"{{{xyl 18 321 663 3}}}",
+								"{{{xyl 18 330 627 3}}}",
+								"{{{xyl 18 330 603 3}}}",
+								"{{{xyl 18 330 579 3}}}",
+								"{{{xyl 18 330 555 4}}}"
 							]
 						}
 					]
@@ -189819,42 +189818,42 @@ export class HelyxPFSQuest15
 					"type": "creature",
 					"ref": "pfsq15_arisen-umbral-pixie",
 					"amount": "2",
-					"cr": "{{{slicexlf 18014 2 'n' 25 11}}}",
-					"tags": "{{{pf2tags 18017 'rare' 18018 'alignment' 18019 'size' 18020 'ancestry' 18021 'ancestry' 18022 'ancestry' 18023 'ancestry'}}}",
+					"cr": "{{{slicexylf 18 72 663 3 'n' 25 11}}}",
+					"tags": "{{{xytags 18 78 650 'rare'}}}{{{xytags 18 99 650 'alignment'}}}{{{xytags 18 114 650 'size'}}}{{{xytags 18 140 650 'ancestry'}}}{{{xytags 18 159 650 'ancestry'}}}{{{xytags 18 190 650 'ancestry'}}}{{{xytags 18 216 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 18024 1}}}",
-						"{{{pxl 18026 1}}}",
-						"{{{pxl 18028 1}}}",
-						"{{{pxl 18030 11}}}",
-						"{{{pxl 18042 1}}}",
-						"{{{pxl 18044 8}}}<hr/>",
-						"{{{pxl 18053 7}}}",
-						"{{{pxl 18061 7}}}<hr/>",
-						"{{{pxl 18069 1}}}",
-						"{{{pxl 18071 6}}}",
-						"{{{pxl 18078 6}}}",
-						"{{{pxl 18085 6}}}"
+						"{{{pxyl 18 72 639 2}}}",
+						"{{{pxyl 18 72 627 2}}}",
+						"{{{pxyl 18 72 615 2}}}",
+						"{{{pxyl 18 72 603 12}}}",
+						"{{{pxyl 18 72 591 2}}}",
+						"{{{pxyl 18 72 579 9}}}<hr/>",
+						"{{{pxyl 18 72 483 8}}}",
+						"{{{pxyl 18 72 471 8}}}<hr/>",
+						"{{{pxyl 18 72 435 2}}}",
+						"{{{pxyl 18 72 423 7}}}",
+						"{{{pxyl 18 72 399 7}}}",
+						"{{{pxyl 18 72 375 7}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_elite-arisen-umbral-pixie",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 18109 2 'n' 30 11}}}",
-					"tags": "{{{pf2tags 18112 'rare' 18113 'alignment' 18114 'size' 18115 'ancestry' 18116 'ancestry' 18117 'ancestry' 18118 'ancestry'}}}",
+					"cr": "{{{slicexylf 18 312 483 3 'n' 30 11}}}",
+					"tags": "{{{xytags 18 317 470 'rare'}}}{{{xytags 18 339 470 'alignment'}}}{{{xytags 18 353 470 'size'}}}{{{xytags 18 380 470 'ancestry'}}}{{{xytags 18 399 470 'ancestry'}}}{{{xytags 18 429 470 'ancestry'}}}{{{xytags 18 455 470 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 18119 1}}}",
-						"{{{pxl 18121 1}}}",
-						"{{{pxl 18123 1}}}",
-						"{{{pxl 18125 11}}}",
-						"{{{pxl 18137 1}}}",
-						"{{{pxl 18139 8}}}<hr/>",
-						"{{{pxl 18148 7}}}",
-						"{{{pxl 18156 7}}}<hr/>",
-						"{{{pxl 18164 1}}}",
-						"{{{pxl 18166 5}}}",
-						"{{{pxl 18172 6}}}",
-						"{{{pxl 18179 6}}}"
+						"{{{pxyl 18 312 459 2}}}",
+						"{{{pxyl 18 312 447 2}}}",
+						"{{{pxyl 18 312 435 2}}}",
+						"{{{pxyl 18 312 423 12}}}",
+						"{{{pxyl 18 312 411 2}}}",
+						"{{{pxyl 18 312 399 9}}}<hr/>",
+						"{{{pxyl 18 312 303 8}}}",
+						"{{{pxyl 18 312 291 8}}}<hr/>",
+						"{{{pxyl 18 312 255 2}}}",
+						"{{{pxyl 18 312 243 6}}}",
+						"{{{pxyl 18 312 219 7}}}",
+						"{{{pxyl 18 312 195 7}}}"
 					]
 				}
 			]
@@ -189865,25 +189864,25 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Encounter A8 (levels 3–4)"
 			},
-			"name": "{{{xlf 19013 0 'an'}}}",
+			"name": "{{{xylf 19 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 19013 0 'an'}}}"
+					"title": "{{{xylf 19 72 687 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "balance",
-					"title": "{{{xlf 19186 0 'an'}}}",
+					"title": "{{{xylf 19 339 683 1 'an'}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 19187 2}}}",
-								"{{{xl 19190 2}}}",
-								"{{{xl 19193 3}}}",
-								"{{{xl 19197 4}}}",
-								"{{{xl 19202 3}}}"
+								"{{{xyl 19 321 663 3}}}",
+								"{{{xyl 19 330 627 3}}}",
+								"{{{xyl 19 330 603 4}}}",
+								"{{{xyl 19 330 567 5}}}",
+								"{{{xyl 19 330 519 4}}}"
 							]
 						}
 					]
@@ -189891,86 +189890,86 @@ export class HelyxPFSQuest15
 				{
 					"type": "creature",
 					"ref": "pfsq15_alystair_lvl3-4",
-					"cr": "{{{slicexlf 19014 1 'n' 19 11}}}",
-					"tags": "{{{pf2tags 19016 'unique' 19017 'alignment' 19018 'size' 19019 'ancestry' 19020 'ancestry'}}}",
+					"cr": "{{{slicexylf 19 72 663 2 'n' 19 11}}}",
+					"tags": "{{{xytags 19 78 650 'unique'}}}{{{xytags 19 106 650 'alignment'}}}{{{xytags 19 122 650 'size'}}}{{{xytags 19 152 650 'ancestry'}}}{{{xytags 19 181 650 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 19021 1}}}",
-						"{{{pxl 19023 1}}}",
-						"{{{pxl 19025 2}}}",
-						"{{{pxl 19028 11}}}",
-						"{{{pxl 19040 1}}}<hr/>",
-						"{{{pxl 19042 7}}}",
-						"{{{pxl 19050 8}}}",
-						"{{{pxl 19059 6}}}<hr/>",
-						"{{{pxl 19066 1}}}",
-						"{{{pxl 19068 6}}}",
-						"{{{pxl 19075 6}}}",
-						"{{{pxl 19082 6}}}",
-						"{{{pxl 19089 8}}}"
+						"{{{pxyl 19 72 639 2}}}",
+						"{{{pxyl 19 72 627 2}}}",
+						"{{{pxyl 19 72 615 3}}}",
+						"{{{pxyl 19 72 591 12}}}",
+						"{{{pxyl 19 72 579 2}}}<hr/>",
+						"{{{pxyl 19 72 567 8}}}",
+						"{{{pxyl 19 72 555 9}}}",
+						"{{{pxyl 19 72 519 7}}}<hr/>",
+						"{{{pxyl 19 72 471 2}}}",
+						"{{{pxyl 19 72 459 7}}}",
+						"{{{pxyl 19 72 435 7}}}",
+						"{{{pxyl 19 72 411 7}}}",
+						"{{{pxyl 19 72 363 9}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_weak-shadow-draugr",
-					"cr": "{{{slicexlf 19098 1 'n' 19 11}}}",
-					"tags": "{{{pf2tags 19100 'uncommon' 19101 'alignment' 19102 'size' 19103 'ancestry' 19104 'ancestry'}}}",
+					"cr": "{{{slicexylf 19 312 447 2 'n' 19 11}}}",
+					"tags": "{{{xytags 19 317 434 'uncommon'}}}{{{xytags 19 355 434 'alignment'}}}{{{xytags 19 369 434 'size'}}}{{{xytags 19 399 434 'ancestry'}}}{{{xytags 19 429 434 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 19105 2}}}",
-						"{{{pxl 19108 1}}}",
-						"{{{pxl 19110 1}}}",
-						"{{{pxl 19112 1}}}",
-						"{{{pxl 19114 11}}}",
-						"{{{pxl 19126 1}}}<hr/>",
-						"{{{pxl 19128 7}}}",
-						"{{{pxl 19136 8}}}",
-						"{{{pxl 19145 7}}}<hr/>",
-						"{{{pxl 19153 1}}}",
-						"{{{pxl 19155 6}}}",
-						"{{{pxl 19162 6}}}",
-						"{{{pxl 19169 7}}}",
-						"{{{pxl 19177 8}}}"
+						"{{{pxyl 19 312 423 3}}}",
+						"{{{pxyl 19 312 411 2}}}",
+						"{{{pxyl 19 312 399 2}}}",
+						"{{{pxyl 19 312 387 2}}}",
+						"{{{pxyl 19 312 375 12}}}",
+						"{{{pxyl 19 312 363 2}}}<hr/>",
+						"{{{pxyl 19 312 351 8}}}",
+						"{{{pxyl 19 312 339 9}}}",
+						"{{{pxyl 19 312 303 8}}}<hr/>",
+						"{{{pxyl 19 312 255 2}}}",
+						"{{{pxyl 19 312 243 7}}}",
+						"{{{pxyl 19 312 219 7}}}",
+						"{{{pxyl 19 312 195 8}}}",
+						"{{{pxyl 19 312 135 9}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_shadow-draugr",
 					"amount": "[O]",
-					"cr": "{{{slicexlf 20013 2 'n' 18 11}}}",
-					"tags": "{{{pf2tags 20016 'uncommon' 20017 'alignment' 20018 'size' 20019 'ancestry' 20020 'ancestry'}}}",
+					"cr": "{{{slicexylf 20 72 687 3 'n' 18 11}}}",
+					"tags": "{{{xytags 20 77 674 'uncommon'}}}{{{xytags 20 115 674 'alignment'}}}{{{xytags 20 130 674 'size'}}}{{{xytags 20 160 674 'ancestry'}}}{{{xytags 20 189 674 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 20021 1}}}",
-						"{{{pxl 20023 1}}}",
-						"{{{pxl 20025 1}}}",
-						"{{{pxl 20027 11}}}",
-						"{{{pxl 20039 1}}}<hr/>",
-						"{{{pxl 20041 7}}}",
-						"{{{pxl 20049 8}}}",
-						"{{{pxl 20058 6}}}<hr/>",
-						"{{{pxl 20065 1}}}",
-						"{{{pxl 20067 6}}}",
-						"{{{pxl 20074 6}}}",
-						"{{{pxl 20081 7}}}",
-						"{{{pxl 20089 8}}}"
+						"{{{pxyl 20 72 663 2}}}",
+						"{{{pxyl 20 72 651 2}}}",
+						"{{{pxyl 20 72 639 2}}}",
+						"{{{pxyl 20 72 627 12}}}",
+						"{{{pxyl 20 72 615 2}}}<hr/>",
+						"{{{pxyl 20 72 603 8}}}",
+						"{{{pxyl 20 72 591 9}}}",
+						"{{{pxyl 20 72 555 7}}}<hr/>",
+						"{{{pxyl 20 72 507 2}}}",
+						"{{{pxyl 20 72 495 7}}}",
+						"{{{pxyl 20 72 471 7}}}",
+						"{{{pxyl 20 72 447 8}}}",
+						"{{{pxyl 20 72 387 9}}}"
 					]
 				},
 				{
 					"type": "creature",
 					"ref": "pfsq15_vengeful-alystair_lvl3-4",
-					"cr": "{{{slicexlf 20098 2 'n' 33 11}}}",
-					"tags": "{{{pf2tags 20101 'unique' 20102 'alignment' 20103 'size' 20104 'ancestry' 20105 'ancestry'}}}",
+					"cr": "{{{slicexylf 20 312 687 3 'n' 33 11}}}",
+					"tags": "{{{xytags 20 317 674 'unique'}}}{{{xytags 20 345 674 'alignment'}}}{{{xytags 20 361 674 'size'}}}{{{xytags 20 391 674 'ancestry'}}}{{{xytags 20 421 674 'ancestry'}}}",
 					"statblock": [
-						"{{{pxl 20106 1}}}",
-						"{{{pxl 20108 2}}}",
-						"{{{pxl 20111 11}}}",
-						"{{{pxl 20123 1}}}<hr/>",
-						"{{{pxl 20125 7}}}",
-						"{{{pxl 20133 8}}}",
-						"{{{pxl 20142 6}}}<hr/>",
-						"{{{pxl 20149 1}}}",
-						"{{{pxl 20151 6}}}",
-						"{{{pxl 20158 6}}}",
-						"{{{pxl 20165 6}}}",
-						"{{{pxl 20172 8}}}"
+						"{{{pxyl 20 312 663 2}}}",
+						"{{{pxyl 20 312 651 3}}}",
+						"{{{pxyl 20 312 627 12}}}",
+						"{{{pxyl 20 312 615 2}}}<hr/>",
+						"{{{pxyl 20 312 603 8}}}",
+						"{{{pxyl 20 312 591 9}}}",
+						"{{{pxyl 20 312 555 7}}}<hr/>",
+						"{{{pxyl 20 312 507 2}}}",
+						"{{{pxyl 20 312 495 7}}}",
+						"{{{pxyl 20 312 471 7}}}",
+						"{{{pxyl 20 312 447 7}}}",
+						"{{{pxyl 20 312 399 9}}}"
 					]
 				}
 			]
@@ -189983,7 +189982,7 @@ export class HelyxPFSQuest15
 		"type": "JournalEntry",
 		"target": "pfsq15_journals"
 	},
-	"name": "03 {{{xlf 21013 0 'an'}}}",
+	"name": "03 {{{xylf 21 227 687 1 'an'}}}",
 	"pages": [
 		{
 			"helyx": {
@@ -189991,7 +189990,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "AMBRUS VALSIN"
 			},
-			"name": "{{{xlf 21014 0 'an'}}} [Image]",
+			"name": "{{{xylf 21 128 399 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'ambrus-valsin.actor'}}}"
 			}
@@ -190002,7 +190001,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "ALYSTAIR CASKWATER"
 			},
-			"name": "{{{xlf 21015 0 'an'}}} [Image]",
+			"name": "{{{xylf 21 110 375 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'alystair-caskwater.actor'}}}"
 			}
@@ -190013,7 +190012,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "SHADOWBORN STALKER"
 			},
-			"name": "{{{xlf 21016 0 'an'}}} [Image]",
+			"name": "{{{xylf 21 342 399 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'shadow-born-stalker.actor'}}}"
 			}
@@ -190024,7 +190023,7 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Skeletal guard"
 			},
-			"name": "{{{xlf 21017 0 'an'}}} [Image]",
+			"name": "{{{xylf 21 366 375 1 'an'}}} [Image]",
 			"img": {
 				"src": "{{{imgpath 'skeletal-guard.actor'}}}"
 			}
@@ -190037,47 +190036,47 @@ export class HelyxPFSQuest15
 		"type": "JournalEntry",
 		"target": "pfsq15_journals"
 	},
-	"name": "05 {{{xlf 22013 0 'any'}}}",
+	"name": "05 {{{xylf 22 72 687 1 'any'}}}",
 	"pages": [
 		{
 			"helyx": {
 				"idname": "pfsq15_oplay_01",
 				"type": "Page"
 			},
-			"name": "{{{xlf 22013 0 'an'}}}",
+			"name": "{{{xylf 22 72 687 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 22013 0 'an'}}}"
+					"title": "{{{xylf 22 72 687 1 'an'}}}"
 				},
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xl 22014 0}}}",
+					"title": "{{{xyl 22 72 663 1}}}",
 					"blocks": [
 						{
 							"type": "table",
 							"columns": "2",
 							"headers": [
-								"{{{xlf 22015 0 'an'}}}",
-								"{{{xf 22016 'an'}}}"
+								"{{{xylf 22 77 648 1 'an'}}}",
+								"{{{xylf 22 138 648 1 'an'}}}"
 							],
 							"lines": [
 								[
-									"{{{pxl 22017 0}}}",
-									"{{{pxl 22018 0}}}"
+									"{{{pxyl 22 77 632 1}}}",
+									"{{{pxyl 22 138 632 1}}}"
 								],
 								[
-									"{{{pxl 22019 0}}}",
-									"{{{pxl 22020 0}}}"
+									"{{{pxyl 22 77 618 1}}}",
+									"{{{pxyl 22 138 618 1}}}"
 								],
 								[
-									"{{{pxl 22021 0}}}",
-									"{{{pxl 22022 0}}}"
+									"{{{pxyl 22 77 604 1}}}",
+									"{{{pxyl 22 138 604 1}}}"
 								],
 								[
-									"{{{pxl 22023 0}}}",
-									"{{{pxl 22024 0}}}"
+									"{{{pxyl 22 77 590 1}}}",
+									"{{{pxyl 22 138 590 1}}}"
 								]
 							]
 						}
@@ -190086,15 +190085,15 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "treasure",
-					"title": "{{{xl 22025 0}}}",
+					"title": "{{{xyl 22 72 567 1}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 22026 4}}}",
-								"{{{xl 22031 9}}}",
-								"{{{xl 22041 13}}}",
-								"{{{xl 22055 4}}}"
+								"{{{xyl 22 72 555 5}}}",
+								"{{{xyl 22 72 531 10}}}",
+								"{{{xyl 22 72 495 14}}}",
+								"{{{xyl 22 72 435 5}}}"
 							]
 						}
 					]
@@ -190102,43 +190101,43 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xl 22060 0}}}",
+					"title": "{{{xyl 22 72 399 1}}}",
 					"blocks": [
 						{
 							"type": "table",
 							"columns": "2",
 							"headers": [
-								"{{{xlf 22061 0 'an'}}}",
-								"{{{xf 22062 'an'}}}"
+								"{{{xylf 22 77 381 1 'an'}}}",
+								"{{{xylf 22 185 381 1 'an'}}}"
 							],
 							"lines": [
 								[
-									"{{{pxl 22063 0}}}",
-									"{{{pxl 22064 0}}}"
+									"{{{pxyl 22 77 365 1}}}",
+									"{{{pxyl 22 185 365 1}}}"
 								],
 								[
-									"{{{pxl 22065 0}}}",
-									"{{{pxl 22066 0}}}"
+									"{{{pxyl 22 77 351 1}}}",
+									"{{{pxyl 22 185 351 1}}}"
 								],
 								[
-									"{{{pxl 22067 0}}}",
-									"{{{pxl 22068 0}}}"
+									"{{{pxyl 22 77 337 1}}}",
+									"{{{pxyl 22 185 337 1}}}"
 								],
 								[
-									"{{{pxl 22069 0}}}",
-									"{{{pxl 22070 0}}}"
+									"{{{pxyl 22 77 323 1}}}",
+									"{{{pxyl 22 185 323 1}}}"
 								]
 							]
 						},
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 22071 3}}}",
-								"{{{xl 22075 0}}}",
-								"{{{xl 22076 0}}}",
-								"{{{xl 22077 0}}}",
-								"{{{xl 22078 0}}}",
-								"{{{xl 22079 3}}}"
+								"{{{xyl 22 72 303 4}}}",
+								"{{{xyl 22 81 255 1}}}",
+								"{{{xyl 22 81 243 1}}}",
+								"{{{xyl 22 81 231 1}}}",
+								"{{{xyl 22 81 219 1}}}",
+								"{{{xyl 22 81 207 4}}}"
 							]
 						}
 					]
@@ -190146,40 +190145,40 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xl 22083 0}}}",
+					"title": "{{{xyl 22 312 687 1}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 22084 1}}}",
-								"{{{xl 22086 2}}}",
-								"{{{xl 22089 5}}}",
-								"{{{xl 22095 2}}}"
+								"{{{xyl 22 312 675 2}}}",
+								"{{{xyl 22 321 651 3}}}",
+								"{{{xyl 22 321 627 6}}}",
+								"{{{xyl 22 321 567 3}}}"
 							]
 						},
 						{
 							"type": "table",
 							"columns": "2",
 							"headers": [
-								"{{{xlf 22098 0 'an'}}}",
-								"{{{xf 22099 'an'}}}"
+								"{{{xylf 22 316 528 1 'an'}}}",
+								"{{{xylf 22 394 528 1 'an'}}}"
 							],
 							"lines": [
 								[
-									"{{{pxl 22100 0}}}",
-									"{{{pxl 22101 0}}}"
+									"{{{pxyl 22 316 512 1}}}",
+									"{{{pxyl 22 394 512 1}}}"
 								],
 								[
-									"{{{pxl 22102 0}}}",
-									"{{{pxl 22103 0}}}"
+									"{{{pxyl 22 316 498 1}}}",
+									"{{{pxyl 22 394 498 1}}}"
 								],
 								[
-									"{{{pxl 22104 0}}}",
-									"{{{pxl 22105 0}}}"
+									"{{{pxyl 22 316 484 1}}}",
+									"{{{pxyl 22 394 484 1}}}"
 								],
 								[
-									"{{{pxl 22106 0}}}",
-									"{{{pxl 22107 0}}}"
+									"{{{pxyl 22 316 470 1}}}",
+									"{{{pxyl 22 394 470 1}}}"
 								]
 							]
 						}
@@ -190188,40 +190187,40 @@ export class HelyxPFSQuest15
 				{
 					"type": "section",
 					"section": "dices",
-					"title": "{{{xl 22109 0}}}",
+					"title": "{{{xyl 22 312 447 1}}}",
 					"blocks": [
 						{
 							"type": "text",
 							"paragraphs": [
-								"{{{xl 22110 1}}}",
-								"{{{xl 22112 2}}}",
-								"{{{xl 22115 5}}}",
-								"{{{xl 22121 2}}}"
+								"{{{xyl 22 312 435 2}}}",
+								"{{{xyl 22 321 411 3}}}",
+								"{{{xyl 22 321 387 6}}}",
+								"{{{xyl 22 321 327 3}}}"
 							]
 						},
 						{
 							"type": "table",
 							"columns": "2",
 							"headers": [
-								"{{{xlf 22124 0 'an'}}}",
-								"{{{xf 22125 'an'}}}"
+								"{{{xylf 22 316 288 1 'an'}}}",
+								"{{{xylf 22 394 288 1 'an'}}}"
 							],
 							"lines": [
 								[
-									"{{{pxl 22126 0}}}",
-									"{{{pxl 22127 0}}}"
+									"{{{pxyl 22 316 272 1}}}",
+									"{{{pxyl 22 394 272 1}}}"
 								],
 								[
-									"{{{pxl 22128 0}}}",
-									"{{{pxl 22129 0}}}"
+									"{{{pxyl 22 316 258 1}}}",
+									"{{{pxyl 22 394 258 1}}}"
 								],
 								[
-									"{{{pxl 22130 0}}}",
-									"{{{pxl 22131 0}}}"
+									"{{{pxyl 22 316 244 1}}}",
+									"{{{pxyl 22 394 244 1}}}"
 								],
 								[
-									"{{{pxl 22132 0}}}",
-									"{{{pxl 22133 0}}}"
+									"{{{pxyl 22 316 230 1}}}",
+									"{{{pxyl 22 394 230 1}}}"
 								]
 							]
 						}
@@ -190235,39 +190234,39 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "Open Game License Version 1.0a"
 			},
-			"name": "{{{xlf 24013 0 'an'}}}",
+			"name": "{{{xylf 24 72 693 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 24013 0 'an'}}}"
+					"title": "{{{xylf 24 72 693 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 24014 1}}}",
-						"{{{xl 24016 29}}}",
-						"{{{xl 24046 5}}}",
-						"{{{xl 24052 1}}}",
-						"{{{xl 24054 2}}}",
-						"{{{xl 24057 3}}}",
-						"{{{xl 24061 4}}}",
-						"{{{xl 24066 10}}}",
-						"{{{xl 24077 2}}}",
-						"{{{xl 24080 3}}}",
-						"{{{xl 24084 1}}}",
-						"{{{xl 24086 2}}}",
-						"{{{xl 24089 3}}}",
-						"{{{xl 24093 3}}}",
-						"{{{xl 24097 2}}}",
-						"{{{xl 24100 0}}}",
-						"{{{xl 24101 1}}}",
-						"{{{xl 24103 3}}}",
-						"{{{xl 24107 2}}}",
-						"{{{xl 24110 2}}}",
-						"{{{xl 24113 1}}}",
-						"{{{xl 24115 6}}}",
-						"{{{xl 24122 4}}}",
-						"{{{xl 24127 2}}}"
+						"{{{xyl 24 72 687 2}}}",
+						"{{{xyl 24 81 674 30}}}",
+						"{{{xyl 24 81 479 6}}}",
+						"{{{xyl 24 81 440 2}}}",
+						"{{{xyl 24 81 427 3}}}",
+						"{{{xyl 24 81 407 4}}}",
+						"{{{xyl 24 81 381 5}}}",
+						"{{{xyl 24 81 349 11}}}",
+						"{{{xyl 24 81 277 3}}}",
+						"{{{xyl 24 81 258 4}}}",
+						"{{{xyl 24 81 232 2}}}",
+						"{{{xyl 24 81 219 3}}}",
+						"{{{xyl 24 81 199 4}}}",
+						"{{{xyl 24 81 173 4}}}",
+						"{{{xyl 24 81 147 3}}}",
+						"{{{xyl 24 81 128 1}}}",
+						"{{{xyl 24 81 121 2}}}",
+						"{{{xyl 24 81 115 4}}}",
+						"{{{xyl 24 81 95 3}}}",
+						"{{{xyl 24 81 82 3}}}",
+						"{{{xyl 24 312 215 2}}}",
+						"{{{xyl 24 312 199 7}}}",
+						"{{{xyl 24 312 159 5}}}",
+						"{{{xyl 24 312 131 3}}}"
 					]
 				}
 			]
@@ -190278,69 +190277,69 @@ export class HelyxPFSQuest15
 				"type": "Page",
 				"notes": "PAIZO INC."
 			},
-			"name": "{{{xlf 24130 0 'an'}}}",
+			"name": "{{{xylf 24 312 693 1 'an'}}}",
 			"blocks": [
 				{
 					"type": "journal-title",
-					"title": "{{{xlf 24130 0 'an'}}}"
+					"title": "{{{xylf 24 312 693 1 'an'}}}"
 				},
 				{
 					"type": "text",
 					"paragraphs": [
-						"{{{xl 24131 1}}}",
-						"{{{xl 24133 1}}}",
-						"{{{xl 24135 1}}}",
-						"{{{xl 24137 1}}}",
-						"{{{xl 24139 1}}}",
-						"{{{xl 24141 1}}}",
-						"{{{xl 24143 1}}}",
-						"{{{xl 24145 1}}}",
-						"{{{xl 24147 1}}}",
-						"{{{xl 24149 3}}}",
-						"{{{xl 24153 1}}}",
-						"{{{xl 24155 1}}}",
-						"{{{xl 24157 1}}}",
-						"{{{xl 24159 1}}}",
-						"{{{xl 24161 1}}}",
-						"{{{xl 24163 1}}}",
-						"{{{xl 24165 1}}}",
-						"{{{xl 24167 1}}}",
-						"{{{xl 24169 1}}}",
-						"{{{xl 24171 1}}}",
-						"{{{xl 24173 1}}}",
-						"{{{xl 24175 1}}}",
-						"{{{xl 24177 1}}}",
-						"{{{xl 24179 1}}}",
-						"{{{xl 24181 1}}}",
-						"{{{xl 24183 1}}}",
-						"{{{xl 24185 1}}}",
-						"{{{xl 24187 1}}}",
-						"{{{xl 24189 1}}}",
-						"{{{xl 24191 1}}}",
-						"{{{xl 24193 1}}}",
-						"{{{xl 24195 1}}}",
-						"{{{xl 24197 1}}}",
-						"{{{xl 24199 1}}}",
-						"{{{xl 24201 1}}}",
-						"{{{xl 24203 1}}}",
-						"{{{xl 24205 1}}}",
-						"{{{xl 24207 1}}}",
-						"{{{xl 24209 1}}}",
-						"{{{xl 24211 1}}}",
-						"{{{xl 24213 1}}}",
-						"{{{xl 24215 1}}}",
-						"{{{xl 24217 1}}}",
-						"{{{xl 24219 1}}}",
-						"{{{xl 24221 1}}}",
-						"{{{xl 24223 1}}}",
-						"{{{xl 24225 1}}}",
-						"{{{xl 24227 1}}}",
-						"{{{xl 24229 1}}}",
-						"{{{xl 24231 1}}}",
-						"{{{xl 24233 1}}}",
-						"{{{xl 24235 1}}}",
-						"{{{xl 24237 1}}}",
-						"{{{xl 24239 3}}}"
+						"{{{xyl 24 312 685 2}}}",
+						"{{{xyl 24 312 677 2}}}",
+						"{{{xyl 24 312 669 2}}}",
+						"{{{xyl 24 312 660 2}}}",
+						"{{{xyl 24 312 652 2}}}",
+						"{{{xyl 24 312 644 2}}}",
+						"{{{xyl 24 312 636 2}}}",
+						"{{{xyl 24 312 628 2}}}",
+						"{{{xyl 24 312 619 2}}}",
+						"{{{xyl 24 312 611 4}}}",
+						"{{{xyl 24 312 595 2}}}",
+						"{{{xyl 24 312 587 2}}}",
+						"{{{xyl 24 312 578 2}}}",
+						"{{{xyl 24 312 570 2}}}",
+						"{{{xyl 24 312 562 2}}}",
+						"{{{xyl 24 312 554 2}}}",
+						"{{{xyl 24 312 546 2}}}",
+						"{{{xyl 24 312 537 2}}}",
+						"{{{xyl 24 312 529 2}}}",
+						"{{{xyl 24 312 521 2}}}",
+						"{{{xyl 24 312 513 2}}}",
+						"{{{xyl 24 312 505 2}}}",
+						"{{{xyl 24 312 496 2}}}",
+						"{{{xyl 24 312 488 2}}}",
+						"{{{xyl 24 312 480 2}}}",
+						"{{{xyl 24 312 472 2}}}",
+						"{{{xyl 24 312 464 2}}}",
+						"{{{xyl 24 312 455 2}}}",
+						"{{{xyl 24 312 447 2}}}",
+						"{{{xyl 24 312 439 2}}}",
+						"{{{xyl 24 312 431 2}}}",
+						"{{{xyl 24 312 423 2}}}",
+						"{{{xyl 24 312 414 2}}}",
+						"{{{xyl 24 312 406 2}}}",
+						"{{{xyl 24 312 398 2}}}",
+						"{{{xyl 24 312 390 2}}}",
+						"{{{xyl 24 312 382 2}}}",
+						"{{{xyl 24 312 373 2}}}",
+						"{{{xyl 24 312 365 2}}}",
+						"{{{xyl 24 312 357 2}}}",
+						"{{{xyl 24 312 349 2}}}",
+						"{{{xyl 24 312 341 2}}}",
+						"{{{xyl 24 312 332 2}}}",
+						"{{{xyl 24 312 324 2}}}",
+						"{{{xyl 24 312 316 2}}}",
+						"{{{xyl 24 312 308 2}}}",
+						"{{{xyl 24 312 300 2}}}",
+						"{{{xyl 24 312 291 2}}}",
+						"{{{xyl 24 312 283 2}}}",
+						"{{{xyl 24 312 275 2}}}",
+						"{{{xyl 24 312 267 2}}}",
+						"{{{xyl 24 312 259 2}}}",
+						"{{{xyl 24 312 250 2}}}",
+						"{{{xyl 24 312 242 4}}}"
 					]
 				}
 			]
@@ -190361,20 +190360,20 @@ export class HelyxPFSQuest15
 ]);
     static itemsFiles =     
     [ 
-        "actors", "journals/00_cover", "journals/01_adventure", "journals/02_appendix1",
-        "journals/03_appendix2", "journals/04_appendix3", "journals/05_backmatter",
+        "actors_v6", "journals/v6/00_cover", "journals/v6/01_adventure", "journals/v6/02_appendix1",
+        "journals/v6/03_appendix2", "journals/v6/04_appendix3", "journals/v6/05_backmatter",
         "scenes/scene-a"
     ]; 
 
     static folders = 
     [ 
-        { idname: "pfsq15_journals", name: "PFSQ15 - {{{xlf 1009 2 'any'}}}", type: "JournalEntry" },
-        { idname: "pfsq15_actors", name: "PFSQ15 - {{{xlf 1009 2 'any'}}}", type: "Actor" },      
+        { idname: "pfsq15_journals", name: "PFSQ15 - {{{xylf 1 110 165 3 'any'}}}", type: "JournalEntry" },
+        { idname: "pfsq15_actors", name: "PFSQ15 - {{{xylf 1 110 165 3 'any'}}}", type: "Actor" },      
         { idname: "pfsq15_bestiary", name: 'Bestiary', parent: "pfsq15_actors" },   
         { idname: "pfsq15_npcs", name: 'NPCs', parent: "pfsq15_actors" },     
         { idname: "pfsq15_hazards", name: 'Hazards', parent: "pfsq15_actors" }, 
         { idname: "pfsq15_uniques", name: 'Uniques', parent: "pfsq15_actors" },         
-        { idname: "pfsq15_scenes", name: "PFSQ15 - {{{xlf 1009 2 'any'}}}", type: "Scene" },  
+        { idname: "pfsq15_scenes", name: "PFSQ15 - {{{xylf 1 110 165 3 'any'}}}", type: "Scene" },  
     ];
 
     static fixes(str, index)
@@ -204534,7 +204533,7 @@ export class HelyxPFSQuest21
     static title = "pfsq21";
     static prefix = "pfsq21";
     static nbPages = 31;
-    static identification = { page: 18, block: 10, value: 'PATHFINDER QUEST #21' };
+    static identification = {position : { page:18,  x:218, y:41}, value: 'PATHFINDER QUEST #21' };
 
     static resources_directories = [ "actors", "scenes", "items", "assets"];
     static drm = "FREE" ;
@@ -204549,8 +204548,8 @@ export class HelyxPFSQuest21
     static summary = 
     {
         cover: { image: "cover", x: 0, y: 0, width: 1261, height: 649 },
-        title: "PFSQ21 - {{{xlf 1009 1 'any'}}}",
-        summary:  "{{{pxl 2081 6}}}"
+        title: "PFSQ21 - {{{xylf 1 104 176 2 'any'}}}",
+        summary:  "{{{pxyl 2 248 339 7}}}"
     };
 
     static contents = 
@@ -204567,34 +204566,1832 @@ export class HelyxPFSQuest21
         }} 
     };
 
-    static fonts = [];
+    static fonts = [{"position":3000,"flags":{"sideblock":true},"roles":["image-name","journal-title"],"index":0}
+,{"position":3001,"flags":{"skip":true},"roles":["author"],"index":1}
+,{"position":3003,"flags":{"skip":true},"roles":["title"],"index":2}
+,{"position":3006,"flags":{"sideblock":true},"roles":["paragraph"],"index":3}
+,{"position":3007,"flags":{"sideblock":true},"roles":["paragraph"],"index":4}
+,{"position":3013,"flags":{},"roles":["journal-title"],"index":5}
+,{"position":3014,"flags":{},"roles":["paragraph"],"index":6}
+,{"position":3018,"flags":{"bold":true},"roles":["paragraph","section"],"index":7}
+,{"position":3062,"flags":{"skip":true},"roles":["page-number"],"index":8}
+,{"position":3065,"flags":{"skip":true},"roles":["map"],"index":9}
+,{"position":3067,"flags":{"skip":true},"roles":["map"],"index":10}
+,{"position":4001,"flags":{"skip":true},"roles":["page-number"],"index":11}
+,{"position":4002,"flags":{"skip":true},"roles":["title"],"index":12}
+,{"position":4004,"flags":{"skip":true},"roles":["title"],"index":13}
+,{"position":4016,"flags":{},"roles":["read-section"],"index":14}
+,{"position":4069,"flags":{"bold":true},"roles":["paragraph","section"],"index":15}
+,{"position":5028,"flags":{},"roles":["section"],"index":16}
+,{"position":5036,"flags":{"bold":true},"roles":["stat-block"],"index":17}
+,{"position":5037,"flags":{},"roles":["stat-block"],"index":18}
+,{"position":5054,"flags":{"italic":true},"roles":["paragraph"],"index":19}
+,{"position":6030,"flags":{},"roles":["journal-title"],"index":20}
+,{"position":6038,"flags":{},"roles":["creature-title"],"index":21}
+,{"position":6057,"flags":{},"roles":["paragraph"],"index":22}
+,{"position":7005,"flags":{"skip":true},"roles":["map"],"index":23}
+,{"position":9009,"flags":{"bold":true,"sideblock":true},"roles":["paragraph"],"index":24}
+,{"position":10020,"flags":{},"roles":["stat-block","pf2-tags"],"index":25}
+,{"position":10057,"flags":{"glyphs":true},"roles":["stat-block"],"index":26,"glyphs":{"[[reaction]]":"<span class='activity-icon'>R</span>","[reaction]":"<span class='activity-icon'>R</span>","[one-action]":"<span class='activity-icon'>A</span>","[two-actions]":"<span class='activity-icon'>D</span>","[three-actions]":"<span class='activity-icon'>T</span>","[free-action]":"<span class='activity-icon'>F</span>"}}
+,{"position":14049,"flags":{"italic":true},"roles":["stat-block"],"index":27}
+,{"position":16008,"flags":{},"roles":["paragraph"],"index":28}
+,{"position":17000,"flags":{"skip":true},"roles":[],"index":29}
+,{"position":17001,"flags":{"skip":true},"roles":[],"index":30}
+,{"position":17004,"flags":{"skip":true},"roles":[],"index":31}
+,{"position":17009,"flags":{"skip":true},"roles":[],"index":32}
+,{"position":17022,"flags":{"skip":true},"roles":[],"index":33}
+,{"position":17033,"flags":{"skip":true},"roles":[],"index":34}
+,{"position":17035,"flags":{"skip":true},"roles":[],"index":35}
+,{"position":18005,"flags":{"bold":true},"roles":["paragraph"],"index":36}
+,{"position":18045,"flags":{},"roles":["journal-title"],"index":37}
+];
     static fonts_files = [ "fonts" ];
 
-    static images = [{"position":{"page":1,"index":106},"idname":"cover","target":"assets"}
-,{"position":{"page":3,"index":291},"idname":"kitsch.actor","target":"actors","tokens":[{"x":37,"y":19,"w":443,"h":443,"idname":"kitsch.token","target":"actors","model":"green_marble"}]}
-,{"position":{"page":3,"index":787},"idname":"absalom","target":"scenes"}
-,{"position":{"page":4,"index":120},"idname":"nairaba.actor","target":"actors","tokens":[{"x":238,"y":57,"w":196,"h":196,"idname":"nairaba.token","target":"actors","model":"green_marble"}]}
-,{"position":{"page":6,"index":120},"idname":"silver-devil.actor","target":"actors","tokens":[{"x":246,"y":78,"w":240,"h":240,"idname":"silver-devil.token","target":"actors","model":"red_evil"}]}
-,{"position":{"page":7,"index":120},"idname":"scene","target":"scenes"}
+    static images = [{"position":{"page":1,"index":79,"x":-1,"y":254},"idname":"cover","target":"assets"}
+,{"position":{"page":3,"index":264,"x":-1,"y":66},"idname":"kitsch.actor","target":"actors","tokens":[{"x":37,"y":19,"w":443,"h":443,"idname":"kitsch.token","target":"actors","model":"green_marble"}]}
+,{"position":{"page":3,"index":760,"x":310,"y":401},"idname":"region","target":"scenes"}
+,{"position":{"page":4,"index":93,"x":11,"y":37},"idname":"nairaba.actor","target":"actors","tokens":[{"x":238,"y":57,"w":196,"h":196,"idname":"nairaba.token","target":"actors","model":"green_marble"}]}
+,{"position":{"page":6,"index":93,"x":-1,"y":44},"idname":"silver-devil.actor","target":"actors","tokens":[{"x":246,"y":78,"w":240,"h":240,"idname":"silver-devil.token","target":"actors","model":"red_evil"}]}
+,{"position":{"page":7,"index":93,"x":530,"y":138},"idname":"scene","target":"scenes","transformation":{"rotation":-90}}
 ];
     static images_files = [ "images" ];
 
-    static import_order = [];
-    static items = new Map([]);
+    static import_order = [ "pfsq21_silver-devil-delinquent", "pfsq21_silver-devil-hooligan", "pfsq21_elite-silver-devil-hooligan", "pfsq21_chelaxian-adjutant", "pfsq21_angry-chelaxian-adjutant", "pfsq21_cover_j", "pfsq21_adventure", "pfsq21_appendix1", "pfsq21_appendix2", "pfsq21_apx3", "pfsq21_oplay", "pfsq21_wog", "pfsq21_scene"];
+    static items = new Map([[ "pfsq21_silver-devil-delinquent" ,{
+	"helyx": {
+		"idname": "pfsq21_silver-devil-delinquent",
+		"type": "Actor",
+		"target": "pfsq21_bestiary",
+		"sources": {
+			"pf2e": {
+				"name": "Silver Devil Delinquent",
+				"type": "compendium",
+				"compendium": "pf2e.pfs-season-6-bestiary"
+			}
+		}
+	},
+	"img": {
+		"src": "{{{imgpath 'silver-devil.actor'}}}"
+	},
+	"token": {
+		"src": "{{{tokenpath 'silver-devil.token'}}}"
+	}
+}]
+,[ "pfsq21_silver-devil-hooligan" ,{
+	"helyx": {
+		"idname": "pfsq21_silver-devil-hooligan",
+		"type": "Actor",
+		"target": "pfsq21_bestiary",
+		"sources": {
+			"pf2e": {
+				"name": "Silver Devil Hooligan",
+				"type": "compendium",
+				"compendium": "pf2e.pfs-season-6-bestiary"
+			}
+		}
+	},
+	"img": {
+		"src": "{{{imgpath 'silver-devil.actor'}}}"
+	},
+	"token": {
+		"src": "{{{tokenpath 'silver-devil.token'}}}"
+	}
+}]
+,[ "pfsq21_elite-silver-devil-hooligan" ,{
+	"helyx": {
+		"idname": "pfsq21_elite-silver-devil-hooligan",
+		"type": "Actor",
+		"target": "pfsq21_bestiary",
+		"sources": {
+			"pf2e": {
+				"name": "Elite Silver Devil Hooligan",
+				"type": "compendium",
+				"compendium": "pf2e.pfs-season-6-bestiary"
+			}
+		}
+	},
+	"img": {
+		"src": "{{{imgpath 'silver-devil.actor'}}}"
+	},
+	"token": {
+		"src": "{{{tokenpath 'silver-devil.token'}}}"
+	}
+}]
+,[ "pfsq21_chelaxian-adjutant" ,{
+	"helyx": {
+		"idname": "pfsq21_chelaxian-adjutant",
+		"type": "Actor",
+		"target": "pfsq21_bestiary",
+		"sources": {
+			"pf2e": {
+				"name": "Chelaxian Adjutant",
+				"type": "compendium",
+				"compendium": "pf2e.pfs-season-6-bestiary"
+			}
+		}
+	}
+}]
+,[ "pfsq21_angry-chelaxian-adjutant" ,{
+	"helyx": {
+		"idname": "pfsq21_angry-chelaxian-adjutant",
+		"type": "Actor",
+		"target": "pfsq21_bestiary",
+		"sources": {
+			"pf2e": {
+				"name": "Angry Chelaxian Adjutant",
+				"type": "compendium",
+				"compendium": "pf2e.pfs-season-6-bestiary"
+			}
+		}
+	}
+}]
+,[ "pfsq21_cover_j" ,{
+	"helyx": {
+		"idname": "pfsq21_cover_j",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "00 {{{xylf 1 104 176 2 'any'}}}",
+	"pages": [
+		{
+			"helyx": {
+				"idname": "pfsq21_cover",
+				"type": "Page"
+			},
+			"name": "Cover [Image]",
+			"img": {
+				"src": "{{{imgpath 'cover'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_2013",
+				"notes": "Front credits"
+			},
+			"name": "Credits",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "Credits"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xlf 2005 0 'b'}}} {{{xl 2007 0}}}",
+						"{{{xlf 2008 0 'b'}}} {{{xl 2010 0}}}",
+						"{{{xlf 2011 0 'b'}}} {{{xl 2013 0}}}",
+						"{{{xlf 2014 0 'b'}}} {{{xl 2016 0}}}",
+						"{{{xlf 2017 0 'b'}}} {{{xl 2019 0}}}",
+						"{{{xlf 2020 0 'b'}}} {{{xl 2022 0}}}",
+						"{{{xlf 2023 0 'b'}}} {{{xl 2025 1}}}",
+						"{{{xlf 2026 0 'b'}}} {{{xl 2028 0}}}",
+						"{{{xlf 2029 0 'b'}}} {{{xl 2031 0}}}",
+						"{{{xlf 2032 0 'b'}}} {{{xl 2034 0}}}",
+						"{{{xlf 2035 0 'b'}}} {{{xl 2037 0}}}",
+						"{{{xlf 2038 0 'b'}}} {{{xl 2040 0}}}",
+						"{{{xlf 2041 0 'b'}}} {{{xl 2043 0}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"idname": "pfsq20_htp",
+				"type": "Page",
+				"notes": "HOW TO PLAY"
+			},
+			"name": "{{{xlf 2044 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 2044 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xf 2044 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xlf 2045 2 'tn'}}}",
+								"{{{xlf 2048 2 'tn'}}}",
+								"{{{xlf 2051 2 'tn'}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xf 2088 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xlf 2089 1 'x'}}}",
+								"{{{xl 2091 2}}}",
+								"{{{xl 2094 1}}}",
+								"{{{xlf 2096 4 'x'}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xf 2080 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 2081 5}}}",
+								"[X] {{{xlf 2086 0 'an'}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xf 2072 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 2073 6}}}"
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}]
+,[ "pfsq21_adventure" ,{
+	"helyx": {
+		"idname": "pfsq21_adventure",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "01 Adventure",
+	"pages": [
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq20_wig",
+				"notes": "Where on Golarion"
+			},
+			"name": "{{{xlf 3005 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 3005 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 3006 6}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_003002",
+				"notes": "Adventure Background"
+			},
+			"name": "{{{xlf 3013 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 3013 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 3014 16}}}",
+						"{{{xl 3031 12}}}",
+						"{{{xl 3054 6}}}",
+						"{{{xl 0 6}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_003001",
+				"notes": "Kitsch"
+			},
+			"name": "{{{xlf 3000 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'kitsch.actor'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_004001",
+				"notes": "Nairaba"
+			},
+			"name": "{{{xlf 4000 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'nairaba.actor'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_004002",
+				"notes": "Getting Started"
+			},
+			"name": "{{{xlf 4006 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 4006 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 4007 8}}}"
+					]
+				},
+				{
+					"type": "read-section",
+					"paragraphs": [
+						"{{{xl 4016 12}}}",
+						"{{{xl 4029 9}}}",
+						"{{{xl 4039 3}}}",
+						"{{{xl 4043 14}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "question",
+					"title": "{{{xlf 4058 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 4059 8}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "question",
+					"title": "{{{xlf 4068 1 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 4070 4}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "question",
+					"title": "{{{xlf 5005 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5006 8}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "question",
+					"title": "{{{xlf 5015 1 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5017 4}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "question",
+					"title": "{{{xlf 5022 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5023 4}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 5028 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5029 6}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "statblock",
+					"statblock": [
+						"{{{pxl 5036 6}}}",
+						"{{{pxl 5043 4}}}",
+						"{{{pxl 5048 2}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_005001",
+				"notes": "Putting in the Legwork"
+			},
+			"name": "{{{xlf 5051 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 5051 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 5052 12}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_005002",
+				"notes": "Preparation Activities"
+			},
+			"name": "{{{xlf 5065 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 5065 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 5066 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5067 6}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "statblock",
+					"statblock": [
+						"{{{pxl 5074 11}}}",
+						"{{{pxl 5086 9}}}",
+						"{{{pxl 5096 1}}}",
+						"{{{pxl 5098 5}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 5104 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 5105 10}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "statblock",
+					"statblock": [
+						"{{{pxl 6064 3}}}",
+						"{{{pxl 6068 1}}}",
+						"{{{pxl 6070 1}}}",
+						"{{{pxl 6072 4}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 6077 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 6078 5}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "statblock",
+					"statblock": [
+						"{{{pxl 6084 3}}}",
+						"{{{pxl 6088 3}}}",
+						"{{{pxl 6092 1}}}",
+						"{{{pxl 6094 2}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 6006 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 6007 8}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "statblock",
+					"statblock": [
+						"{{{pxl 6016 4}}}",
+						"{{{pxl 6021 2}}}",
+						"{{{pxl 6024 1}}}",
+						"{{{pxl 6026 3}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_006001",
+				"notes": "Silver Devil"
+			},
+			"name": "{{{xlf 6000 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'silver-devil.actor'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_006002",
+				"notes": "Show Time! Moderate"
+			},
+			"name": "{{{xlf 6030 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 6030 0 'an'}}}",
+					"cr": "{{{xlf 6031 0 'n'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 6032 5}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 6038 2 'tn'}}}",
+					"statblock": [
+						"{{{pxl 6041 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 6042 2 'tn'}}}",
+					"statblock": [
+						"{{{pxl 6045 0}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 6046 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "creature",
+							"name": "{{{xlf 6047 2 'tn'}}}",
+							"statblock": [
+								"{{{pxl 6050 0}}}"
+							]
+						},
+						{
+							"type": "creature",
+							"name": "{{{xlf 6051 2 'tn'}}}",
+							"statblock": [
+								"{{{pxl 6054 0}}}"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_A",
+				"notes": "The Hideout Moderate"
+			},
+			"name": "{{{xlf 6055 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 6055 0 'an'}}}",
+					"cr": "{{{xlf 6056 0 'n'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 6057 2}}}"
+					]
+				},
+				{
+					"type": "read-section",
+					"paragraphs": [
+						"{{{xl 6060 3}}}{{{xl 8005 2}}}",
+						"{{{xl 8008 1}}}",
+						"{{{xl 8010 3}}}",
+						"{{{xl 8014 4}}}"
+					]
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 8019 8}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 8028 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "creature",
+							"ref": "pfsq21_silver-devil-delinquent",
+							"cr": "{{{xlf 6031 0 'n'}}}",
+							"amount": 2,
+							"statblock": [
+								"{{{pxl 8032 0}}}"
+							]
+						},
+						{
+							"type": "creature",
+							"ref": "pfsq21_chelaxian-adjutant",
+							"cr": "{{{xlf 8035 0 'n'}}}",
+							"statblock": [
+								"{{{pxl 8036 0}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 8037 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "creature",
+							"ref": "pfsq21_silver-devil-hooligan",
+							"cr": "{{{xlf 6040 0 'n'}}}",
+							"amount": 2,
+							"statblock": [
+								"{{{pxl 8041 0}}}"
+							]
+						},
+						{
+							"type": "creature",
+							"ref": "pfsq21_angry-chelaxian-adjutant",
+							"cr": "{{{xlf 6044 0 'n'}}}",
+							"statblock": [
+								"{{{pxl 8045 0}}}"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_008001",
+				"notes": "Conclusion"
+			},
+			"name": "{{{xlf 8046 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 8046 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 8047 14}}}"
+					]
+				},
+				{
+					"type": "section",
+					"section": "development",
+					"title": "{{{xlf 8062 0 'nd'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 8063 8}}}"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_008002",
+				"notes": "Reporting Notes"
+			},
+			"name": "{{{xlf 8072 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 8072 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 8073 1}}}"
+					]
+				}
+			]
+		}
+	]
+}]
+,[ "pfsq21_appendix1" ,{
+	"helyx": {
+		"idname": "pfsq21_appendix1",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "02 {{{xlf 9023 0 'an'}}}",
+	"pages": [
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_009002",
+				"notes": "Appendix 1: Level 1–2 Encounters"
+			},
+			"name": "{{{xlf 9023 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 9023 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 9024 8}}}",
+						"{{{xl 9033 6}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_009003",
+				"notes": "Show Time! (levels 1–2)"
+			},
+			"name": "{{{xlf 9040 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 9040 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "balance",
+					"title": "{{{xlf 9005 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 9006 2}}}",
+								"{{{xl 9009 2}}}",
+								"{{{xl 9012 2}}}",
+								"{{{xl 9015 3}}}",
+								"{{{xl 9019 3}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9041 0 'tn'}}}",
+					"cr": "{{{xlf 9043 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9044 4}}}",
+						"{{{pxl 9049 0}}}",
+						"{{{pxl 9050 0}}}",
+						"{{{pxl 9051 0}}}",
+						"{{{pxl 9052 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9053 0 'tn'}}}",
+					"cr": "{{{xlf 9055 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9056 4}}}",
+						"{{{pxl 9061 0}}}",
+						"{{{pxl 9062 0}}}",
+						"{{{pxl 9063 0}}}",
+						"{{{pxl 9064 0}}}",
+						"{{{pxl 9065 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9066 0 'tn'}}}",
+					"cr": "{{{xlf 9068 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9069 4}}}",
+						"{{{pxl 9074 0}}}",
+						"{{{pxl 9075 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9076 0 'tn'}}}",
+					"cr": "{{{xlf 9078 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9079 4}}}",
+						"{{{pxl 9084 0}}}",
+						"{{{pxl 9085 0}}}",
+						"{{{pxl 9086 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9087 0 'tn'}}}",
+					"cr": "{{{xlf 9089 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9090 4}}}",
+						"{{{pxl 9095 0}}}",
+						"{{{pxl 9096 0}}}",
+						"{{{pxl 9097 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 9098 0 'tn'}}}",
+					"cr": "{{{xlf 9100 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 9101 4}}}",
+						"{{{pxl 9106 0}}}",
+						"{{{pxl 9107 0}}}",
+						"{{{pxl 9108 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 10005 0 'tn'}}}",
+					"cr": "{{{xlf 10006 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 10007 2}}}",
+						"{{{pxl 10010 0}}}",
+						"{{{pxl 10011 0}}}",
+						"{{{pxl 10012 0}}}",
+						"{{{pxl 10013 0}}}",
+						"{{{pxl 10014 0}}}",
+						"{{{pxl 10015 0}}}",
+						"{{{pxl 10016 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_silver-devil-delinquent",
+					"cr": "{{{xlf 10019 0 'n'}}}",
+					"amount": 4,
+					"statblock": [
+						"{{{pxl 10023 1}}}",
+						"{{{pxl 10025 1}}}",
+						"{{{pxl 10027 1}}}",
+						"{{{pxl 10029 11}}}",
+						"{{{pxl 10041 1}}}{{{hr}}}",
+						"{{{pxl 10043 7}}}",
+						"{{{pxl 10051 1}}}{{{hr}}}",
+						"{{{pxl 10053 1}}}",
+						"{{{pxl 10055 4}}}",
+						"{{{pxl 10060 3}}}",
+						"{{{pxl 10064 3}}}",
+						"{{{pxl 10068 3}}}"
+					],
+					"tags": "{{{pf2tags 10020 'size' 10021 'ancestry' 10022 'ancestry'}}}"
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_011002",
+				"notes": "The Hideout (levels 1–2)"
+			},
+			"name": "{{{xlf 11005 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 11005 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "balance",
+					"title": "{{{xlf 11130 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 11131 2}}}",
+								"{{{xl 11134 3}}}",
+								"{{{xl 11138 2}}}",
+								"{{{xl 11141 2}}}",
+								"{{{xl 11144 4}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_chelaxian-adjutant",
+					"cr": "{{{xlf 11008 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 11012 1}}}",
+						"{{{pxl 11014 1}}}",
+						"{{{pxl 11016 1}}}",
+						"{{{pxl 11018 11}}}",
+						"{{{pxl 11030 2}}}{{{hr}}}",
+						"{{{pxl 11033 7}}}",
+						"{{{pxl 11041 1}}}{{{hr}}}",
+						"{{{pxl 11043 1}}}",
+						"{{{pxl 11045 3}}}",
+						"{{{pxl 11049 4}}}",
+						"{{{pxl 11054 4}}}",
+						"{{{pxl 11059 4}}}",
+						"{{{pxl 11064 10}}}"
+					],
+					"tags": "{{{pf2tags 11009 'size' 11010 'ancestry' 11011 'ancestry'}}}"
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_silver-devil-delinquent",
+					"cr": "{{{xlf 11077 0 'n'}}}",
+					"amount": "[2]",
+					"statblock": [
+						"{{{pxl 11081 1}}}",
+						"{{{pxl 11083 1}}}",
+						"{{{pxl 11085 1}}}",
+						"{{{pxl 11087 11}}}",
+						"{{{pxl 11099 1}}}{{{hr}}}",
+						"{{{pxl 11101 7}}}",
+						"{{{pxl 11109 1}}}{{{hr}}}",
+						"{{{pxl 11111 1}}}",
+						"{{{pxl 11113 4}}}",
+						"{{{pxl 11118 3}}}",
+						"{{{pxl 11122 3}}}",
+						"{{{pxl 11126 3}}}"
+					],
+					"tags": "{{{pf2tags 11078 'size' 11079 'ancestry' 11080 'ancestry'}}}"
+				}
+			]
+		}
+	]
+}]
+,[ "pfsq21_appendix2" ,{
+	"helyx": {
+		"idname": "pfsq21_appendix2",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "03 {{{xlf 12023 1 'an'}}}",
+	"pages": [
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_012002",
+				"notes": "Appendix 2: Level 3–4 Encounters"
+			},
+			"name": "{{{xlf 12023 1 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 12023 1 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 12025 8}}}",
+						"{{{xl 12034 6}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_012003",
+				"notes": "Show Time! (levels 3–4)"
+			},
+			"name": "{{{xlf 12041 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 12041 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "balance",
+					"title": "{{{xlf 12005 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 12006 2}}}",
+								"{{{xl 12009 2}}}",
+								"{{{xl 12012 2}}}",
+								"{{{xl 12015 3}}}",
+								"{{{xl 12019 3}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12042 0 'tn'}}}",
+					"cr": "{{{xlf 12044 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12045 4}}}",
+						"{{{pxl 12050 0}}}",
+						"{{{pxl 12051 0}}}",
+						"{{{pxl 12052 0}}}",
+						"{{{pxl 12053 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12054 0 'tn'}}}",
+					"cr": "{{{xlf 12056 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12057 4}}}",
+						"{{{pxl 12062 0}}}",
+						"{{{pxl 12063 0}}}",
+						"{{{pxl 12064 0}}}",
+						"{{{pxl 12065 0}}}",
+						"{{{pxl 12066 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12067 0 'tn'}}}",
+					"cr": "{{{xlf 12069 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12070 4}}}",
+						"{{{pxl 12075 0}}}",
+						"{{{pxl 12076 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12077 0 'tn'}}}",
+					"cr": "{{{xlf 12079 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12080 4}}}",
+						"{{{pxl 12085 0}}}",
+						"{{{pxl 12086 0}}}",
+						"{{{pxl 12087 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12088 0 'tn'}}}",
+					"cr": "{{{xlf 12090 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12091 4}}}",
+						"{{{pxl 12096 0}}}",
+						"{{{pxl 12097 0}}}",
+						"{{{pxl 12098 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 12099 0 'tn'}}}",
+					"cr": "{{{xlf 12101 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 12102 4}}}",
+						"{{{pxl 12107 0}}}",
+						"{{{pxl 12108 0}}}",
+						"{{{pxl 12109 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"name": "{{{xlf 13005 0 'tn'}}}",
+					"cr": "{{{xlf 13007 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 13008 2}}}",
+						"{{{pxl 13011 0}}}",
+						"{{{pxl 13012 0}}}",
+						"{{{pxl 13013 0}}}",
+						"{{{pxl 13014 0}}}",
+						"{{{pxl 13015 0}}}",
+						"{{{pxl 13016 0}}}",
+						"{{{pxl 13017 0}}}"
+					]
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_silver-devil-hooligan",
+					"cr": "{{{xlf 13020 0 'n'}}}",
+					"amount": 4,
+					"statblock": [
+						"{{{pxl 13024 1}}}",
+						"{{{pxl 13026 1}}}",
+						"{{{pxl 13028 2}}}",
+						"{{{pxl 13031 11}}}",
+						"{{{pxl 13043 1}}}{{{hr}}}",
+						"{{{pxl 13045 7}}}",
+						"{{{pxl 13053 1}}}{{{hr}}}",
+						"{{{pxl 13055 1}}}",
+						"{{{pxl 13057 4}}}",
+						"{{{pxl 13062 4}}}",
+						"{{{pxl 13067 4}}}",
+						"{{{pxl 13072 3}}}",
+						"{{{pxl 13076 2}}}"
+					],
+					"tags": "{{{pf2tags 13021 'size' 13022 'ancestry' 13023 'ancestry'}}}"
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_014002",
+				"notes": "The Hideout (levels 3–4)"
+			},
+			"name": "{{{xlf 14005 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 14005 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "balance",
+					"title": "{{{xlf 14198 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 14199 2}}}",
+								"{{{xl 14202 2}}}",
+								"{{{xl 14205 2}}}",
+								"{{{xl 14208 2}}}",
+								"{{{xl 14211 3}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_angry-chelaxian-adjutant",
+					"cr": "{{{xlf 14008 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 14012 1}}}",
+						"{{{pxl 14014 1}}}",
+						"{{{pxl 14016 2}}}",
+						"{{{pxl 14019 11}}}",
+						"{{{pxl 14031 2}}}{{{hr}}}",
+						"{{{pxl 14034 7}}}",
+						"{{{pxl 14042 1}}}{{{hr}}}",
+						"{{{pxl 14044 1}}}",
+						"{{{pxl 14046 5}}}",
+						"{{{pxl 14052 4}}}",
+						"{{{pxl 14057 4}}}",
+						"{{{pxl 14062 4}}}",
+						"{{{pxl 14067 8}}}"
+					],
+					"tags": "{{{pf2tags 14009 'size' 14010 'ancestry' 14011 'ancestry'}}}"
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_silver-devil-hooligan",
+					"cr": "{{{xlf 14078 0 'n'}}}",
+					"amount": "[2]",
+					"statblock": [
+						"{{{pxl 14082 1}}}",
+						"{{{pxl 14084 1}}}",
+						"{{{pxl 14086 2}}}",
+						"{{{pxl 14089 11}}}",
+						"{{{pxl 14101 1}}}{{{hr}}}",
+						"{{{pxl 14103 7}}}",
+						"{{{pxl 14111 1}}}{{{hr}}}",
+						"{{{pxl 14113 1}}}",
+						"{{{pxl 14115 4}}}",
+						"{{{pxl 14120 4}}}",
+						"{{{pxl 14125 4}}}",
+						"{{{pxl 14130 3}}}",
+						"{{{pxl 14134 2}}}"
+					],
+					"tags": "{{{pf2tags 14079 'size' 14080 'ancestry' 14081 'ancestry'}}}"
+				},
+				{
+					"type": "creature",
+					"ref": "pfsq21_elite-silver-devil-hooligan",
+					"cr": "{{{xlf 14139 0 'n'}}}",
+					"statblock": [
+						"{{{pxl 14143 1}}}",
+						"{{{pxl 14145 1}}}",
+						"{{{pxl 14147 2}}}",
+						"{{{pxl 14150 11}}}",
+						"{{{pxl 14162 1}}}{{{hr}}}",
+						"{{{pxl 14164 7}}}",
+						"{{{pxl 14172 1}}}{{{hr}}}",
+						"{{{pxl 14174 1}}}",
+						"{{{pxl 14176 4}}}",
+						"{{{pxl 14181 4}}}",
+						"{{{pxl 14186 4}}}",
+						"{{{pxl 14191 3}}}",
+						"{{{pxl 14195 2}}}"
+					],
+					"tags": "{{{pf2tags 14140 'size' 14141 'ancestry' 14142 'ancestry'}}}"
+				}
+			]
+		}
+	]
+}]
+,[ "pfsq21_apx3" ,{
+	"helyx": {
+		"idname": "pfsq21_apx3",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "04 {{{xlf 15005 0 'an'}}}",
+	"pages": [
+		{
+			"helyx": {
+				"idname": "pfsq21_img1",
+				"type": "Page",
+				"notes": "dacilane"
+			},
+			"name": "{{{xlf 15006 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'kitsch.actor'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"idname": "pfsq21_img2",
+				"type": "Page",
+				"notes": "INKBLOOM"
+			},
+			"name": "{{{xlf 15007 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'silver-devil.actor'}}}"
+			}
+		},
+		{
+			"helyx": {
+				"idname": "pfsq21_img3",
+				"type": "Page",
+				"notes": "JINKIN"
+			},
+			"name": "{{{xlf 15008 0 'an'}}} [Image]",
+			"img": {
+				"src": "{{{imgpath 'nairaba.actor'}}}"
+			}
+		}
+	]
+}]
+,[ "pfsq21_oplay" ,{
+	"helyx": {
+		"idname": "pfsq21_oplay",
+		"type": "JournalEntry",
+		"target": "pfsq21_journals"
+	},
+	"name": "05 {{{xlf 16005 0 'any'}}}",
+	"pages": [
+		{
+			"helyx": {
+				"idname": "pfsq21_oplay_01",
+				"type": "Page"
+			},
+			"name": "{{{xlf 16005 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 16005 0 'an'}}}"
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xlf 16006 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "table",
+							"columns": "2",
+							"headers": [
+								"{{{xlf 16052 0 'an'}}}",
+								"{{{xf 16053 'an'}}}"
+							],
+							"lines": [
+								[
+									"{{{pxl 16054 0}}}",
+									"{{{pxl 16055 0}}}"
+								],
+								[
+									"{{{pxl 16056 0}}}",
+									"{{{pxl 16057 0}}}"
+								],
+								[
+									"{{{pxl 16058 0}}}",
+									"{{{pxl 16059 0}}}"
+								],
+								[
+									"{{{pxl 16060 0}}}",
+									"{{{pxl 16061 0}}}"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "treasure",
+					"title": "{{{xlf 16007 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 16008 3}}}",
+								"{{{xl 16012 3}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xlf 16016 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "table",
+							"columns": "2",
+							"headers": [
+								"{{{xlf 16017 0 'an'}}}",
+								"{{{xf 16018 'an'}}}"
+							],
+							"lines": [
+								[
+									"{{{pxl 16019 0}}}",
+									"{{{pxl 16020 0}}}"
+								],
+								[
+									"{{{pxl 16021 0}}}",
+									"{{{pxl 16022 0}}}"
+								],
+								[
+									"{{{pxl 16023 0}}}",
+									"{{{pxl 16024 0}}}"
+								],
+								[
+									"{{{pxl 16025 0}}}",
+									"{{{pxl 16026 0}}}"
+								]
+							]
+						},
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 16027 3}}}",
+								"{{{xl 16031 0}}}",
+								"{{{xl 16032 0}}}",
+								"{{{xl 16033 0}}}",
+								"{{{xl 16034 0}}}",
+								"{{{xl 16035 3}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xlf 16039 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "table",
+							"columns": "2",
+							"headers": [
+								"{{{xlf 16040 0 'an'}}}",
+								"{{{xf 16041 'an'}}}"
+							],
+							"lines": [
+								[
+									"{{{pxl 16042 0}}}",
+									"{{{pxl 16043 0}}}"
+								],
+								[
+									"{{{pxl 16044 0}}}",
+									"{{{pxl 16045 0}}}"
+								],
+								[
+									"{{{pxl 16046 0}}}",
+									"{{{pxl 16047 0}}}"
+								],
+								[
+									"{{{pxl 16048 0}}}",
+									"{{{pxl 16049 0}}}"
+								]
+							]
+						},
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 16050 1}}}",
+								"{{{xl 16062 2}}}",
+								"{{{xl 16065 5}}}",
+								"{{{xl 16071 2}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xlf 16074 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "table",
+							"columns": "2",
+							"headers": [
+								"{{{xlf 16075 0 'an'}}}",
+								"{{{xf 16076 'an'}}}"
+							],
+							"lines": [
+								[
+									"{{{pxl 16077 0}}}",
+									"{{{pxl 16078 0}}}"
+								],
+								[
+									"{{{pxl 16079 0}}}",
+									"{{{pxl 16080 0}}}"
+								],
+								[
+									"{{{pxl 16081 0}}}",
+									"{{{pxl 16082 0}}}"
+								],
+								[
+									"{{{pxl 16083 0}}}",
+									"{{{pxl 16084 0}}}"
+								]
+							]
+						},
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 16085 1}}}",
+								"{{{xl 16087 2}}}",
+								"{{{xl 16090 5}}}",
+								"{{{xl 16096 2}}}"
+							]
+						}
+					]
+				},
+				{
+					"type": "section",
+					"section": "dices",
+					"title": "{{{xlf 16099 0 'an'}}}",
+					"blocks": [
+						{
+							"type": "text",
+							"paragraphs": [
+								"{{{xl 16100 11}}}",
+								"{{{xl 16112 1}}}",
+								"{{{xl 16114 3}}}",
+								"{{{xl 16117 1}}}",
+								"{{{xl 16119 1}}}",
+								"{{{xl 16121 1}}}"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_license",
+				"notes": "Open Game License Version 1.0a"
+			},
+			"name": "{{{xlf 18045 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 18045 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 18046 4}}}",
+						"{{{xl 18051 1}}}",
+						"{{{xl 18053 1}}}",
+						"{{{xl 18055 4}}}",
+						"{{{xl 18060 7}}}",
+						"{{{xl 18068 1}}}",
+						"{{{xl 18070 4}}}"
+					]
+				}
+			]
+		},
+		{
+			"helyx": {
+				"type": "Page",
+				"idname": "pfsq21_end_credits",
+				"notes": "PAIZO INC."
+			},
+			"name": "{{{xlf 18005 0 'an'}}}",
+			"blocks": [
+				{
+					"type": "journal-title",
+					"title": "{{{xlf 18005 0 'an'}}}"
+				},
+				{
+					"type": "text",
+					"paragraphs": [
+						"{{{xl 18006 1}}}",
+						"{{{xl 18008 1}}}",
+						"{{{xl 18010 1}}}",
+						"{{{xl 18012 1}}}",
+						"{{{xl 18014 1}}}",
+						"{{{xl 18016 1}}}",
+						"{{{xl 18018 1}}}",
+						"{{{xl 18020 2}}}",
+						"{{{xl 18023 2}}}",
+						"{{{xl 18026 1}}}",
+						"{{{xl 18028 1}}}",
+						"{{{xl 18030 1}}}",
+						"{{{xl 18032 1}}}",
+						"{{{xl 18034 1}}}",
+						"{{{xl 18036 1}}}",
+						"{{{xl 18038 1}}}",
+						"{{{xl 18040 2}}}",
+						"{{{xl 18043 1}}}{{{xl 18075 1}}}",
+						"{{{xl 18076 1}}}",
+						"{{{xl 18078 1}}}",
+						"{{{xl 18080 1}}}",
+						"{{{xl 18082 1}}}",
+						"{{{xl 18084 1}}}",
+						"{{{xl 18086 1}}}",
+						"{{{xl 18088 1}}}",
+						"{{{xl 18090 1}}}",
+						"{{{xl 18092 1}}}",
+						"{{{xl 18094 3}}}",
+						"{{{xl 18098 1}}}",
+						"{{{xl 18102 3}}}",
+						"{{{xl 18106 1}}}",
+						"{{{xl 18108 1}}}",
+						"{{{xl 18110 1}}}",
+						"{{{xl 18112 1}}}",
+						"{{{xl 18114 3}}}",
+						"{{{xl 18118 1}}}",
+						"{{{xl 18120 1}}}",
+						"{{{xl 18122 1}}}",
+						"{{{xl 18124 1}}}",
+						"{{{xl 18126 1}}}",
+						"{{{xl 18128 1}}}",
+						"{{{xl 18130 1}}}",
+						"{{{xl 18132 1}}}",
+						"{{{xl 18134 3}}}",
+						"{{{xl 18138 1}}}",
+						"{{{xl 18140 1}}}",
+						"{{{xl 18142 1}}}",
+						"{{{xl 18144 1}}}",
+						"{{{xl 18146 1}}}",
+						"{{{xl 18148 3}}}",
+						"{{{xl 18152 4}}}",
+						"{{{xl 18157 1}}}",
+						"{{{xl 18159 1}}}",
+						"{{{xl 18161 1}}}",
+						"{{{xl 18163 1}}}",
+						"{{{xl 18165 4}}}"
+					]
+				}
+			]
+		}
+	]
+}]
+,[ "pfsq21_wog" ,{
+	"helyx": {
+		"idname": "pfsq21_wog",
+		"target": "pfsq21_scenes",
+		"type": "Scene"
+	},
+	"name": "{{{xylf 3 344 599 1 'an'}}}",
+	"includes": [
+		"modules/pf2-pdf-en-import/datas/imports/quests/pfsq21-infernal-infiltration/wog.json"
+	],
+	"drawings": [
+		{
+			"strokeWidth": 0,
+			"strokeColor": "#ffffff",
+			"strokeAlpha": 1,
+			"bezierFactor": 0,
+			"fillType": 0,
+			"fillColor": "#ffffff",
+			"fillAlpha": 0.5,
+			"texture": null,
+			"text": "{{{xylf 3 317 529 1 'un'}}}",
+			"fontFamily": "",
+			"fontSize": 16,
+			"textColor": "#ffffff",
+			"textAlpha": 1,
+			"elevation": 0,
+			"levels": [
+				"defaultLevel0000"
+			],
+			"interface": false,
+			"x": 6,
+			"y": 3,
+			"sort": 2,
+			"shape": {
+				"type": "r",
+				"width": 88,
+				"height": 38,
+				"radius": null,
+				"points": []
+			},
+			"rotation": 0,
+			"hidden": false,
+			"locked": false,
+			"flags": {},
+			"name": "",
+			"_id": "e77umMFuUKISCEnE"
+		},
+		{
+			"strokeWidth": 0,
+			"strokeColor": "#ffffff",
+			"strokeAlpha": 1,
+			"bezierFactor": 0,
+			"fillType": 0,
+			"fillColor": "#ffffff",
+			"fillAlpha": 0.5,
+			"texture": null,
+			"text": "{{{xylf 3 365 500 1 'an'}}}",
+			"fontFamily": "",
+			"fontSize": 16,
+			"textColor": "#ffffff",
+			"textAlpha": 1,
+			"elevation": 0,
+			"levels": [
+				"defaultLevel0000"
+			],
+			"interface": false,
+			"x": 130,
+			"y": 64,
+			"sort": 2,
+			"shape": {
+				"type": "r",
+				"width": 88,
+				"height": 38,
+				"radius": null,
+				"points": []
+			},
+			"_id": "XgkOR0Ym4k7PenM0",
+			"rotation": 0,
+			"hidden": false,
+			"locked": false,
+			"flags": {},
+			"name": ""
+		}
+	]
+}]
+,[ "pfsq21_scene" ,{
+	"helyx": {
+		"idname": "pfsq21_scene",
+		"target": "pfsq21_scenes",
+		"type": "Scene"
+	},
+	"name": "{{{xylf 7 80 677 1 'an'}}}",
+	"includes": [
+		"modules/pf2-pdf-en-import/datas/imports/quests/pfsq21-infernal-infiltration/scene.json"
+	],
+	"drawings": [
+		{
+			"strokeWidth": 8,
+			"strokeColor": "#ffffff",
+			"strokeAlpha": 1,
+			"bezierFactor": 0,
+			"fillType": 0,
+			"fillColor": "#ffffff",
+			"fillAlpha": 0.5,
+			"texture": null,
+			"text": "{{{xylf 7 339 550 1 'un'}}}",
+			"fontFamily": "",
+			"fontSize": 48,
+			"textColor": "#ffffff",
+			"textAlpha": 1,
+			"elevation": 0,
+			"levels": [
+				"defaultLevel0000"
+			],
+			"interface": false,
+			"x": 1200,
+			"y": 600,
+			"sort": 0,
+			"shape": {
+				"type": "r",
+				"width": 700,
+				"height": 400,
+				"radius": null,
+				"points": []
+			},
+			"_id": "eCYrYoFnTntXzUjc",
+			"rotation": 0,
+			"hidden": false,
+			"locked": false,
+			"flags": {},
+			"name": ""
+		}
+	],
+	"notes": [
+		{
+			"entryId": "rFlrOzPs129ndeba",
+			"pageId": "ChhFy14UYAfAuyT9",
+			"helyx": {
+				"idname": "pfsq21_A"
+			},
+			"global": false,
+			"levels": [
+				"defaultLevel0000"
+			],
+			"x": 100,
+			"y": 100,
+			"elevation": 0,
+			"sort": 0,
+			"locked": false,
+			"iconSize": 100,
+			"texture": {
+				"tint": "#ffffff",
+				"src": "icons/svg/book.svg",
+				"anchorX": 0.5,
+				"anchorY": 0.5,
+				"fit": "contain",
+				"scaleX": 1,
+				"scaleY": 1,
+				"alphaThreshold": 0
+			},
+			"text": "",
+			"fontFamily": "",
+			"fontSize": 32,
+			"textColor": "#ffffff",
+			"textAnchor": 1,
+			"_id": "KV5r99nwGndoJ22e",
+			"flags": {}
+		}
+	]
+}]
+]);
     static itemsFiles =     
     [ 
         "actors", "journals/00_cover", "journals/01_adventure", "journals/02_appendix1",
         "journals/03_appendix2", "journals/04_appendix3", "journals/05_backmatter",
+        "scenes/wog", "scenes/scene"
     ]; 
 
     static folders = 
     [ 
-        { idname: "pfsq21_journals", name: "pfsq21 - {{{xlf 1009 1 'any'}}}", type: "JournalEntry" },
-        { idname: "pfsq21_actors", name: "pfsq21 - {{{xlf 1009 1 'any'}}}", type: "Actor" },    
+        { idname: "pfsq21_journals", name: "PFSQ21 - {{{xylf 1 104 176 2 'any'}}}", type: "JournalEntry" },
+        { idname: "pfsq21_actors", name: "PFSQ21 - {{{xylf 1 104 176 2 'any'}}}", type: "Actor" },    
         { idname: "pfsq21_bestiary", name: 'Bestiary', parent: "pfsq21_actors" },      
         { idname: "pfsq21_npcs", name: 'NPCs', parent: "pfsq21_actors" },          
         { idname: "pfsq21_uniques", name: 'Uniques', parent: "pfsq21_actors" },         
-        { idname: "pfsq21_scenes", name: "pfsq21 - {{{xlf 1009 1 'any'}}}", type: "Scene" },  
+        { idname: "pfsq21_scenes", name: "PFSQ21 - {{{xylf 1 104 176 2 'any'}}}", type: "Scene" },  
     ];
 
     static fixes(str, index)
